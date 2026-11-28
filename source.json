@@ -1,68 +1,48 @@
 {
-  "version": 1,
+  "version": 3,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
-    "url": "https://t.me/your_channel_here"
+    "url": "https://t.me/your_channel"
   },
   "ads_config": {
     "enabled": true,
+    "banner_enabled": true,
     "interstitial_interval_minutes": 60,
-    "native_ad_every_n_items": 4,
-    "active_network": "test_mode"
+    "active_network": "test_mode",
+    "startio_app_id": ""
   },
   "categories": [
-    { "id": "featured", "name": "الأكثر مشاهدة" },
-    { "id": "live", "name": "مباريات مباشرة" },
-    { "id": "test", "name": "قنوات التجربة" }
+    { "id": "bein", "name": "باقة beIN Sports" }
   ],
   "channels": [
     {
-      "id": "ch_1",
-      "category_id": "featured",
-      "name": "قناة التجربة 1 (HD)",
-      "logo": "https://via.placeholder.com/300x300/1a1a2e/ffffff?text=CH+1",
+      "id": "bein_1",
+      "category_id": "bein",
+      "name": "beIN Sports 1 HD",
+      "logo": "",
       "type": "hls",
       "servers": [
         {
-          "name": "السيرفر الأساسي (Auto)",
-          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "name": "سيرفر 1 (صوت وصورة - index)",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live2/index.m3u8",
           "headers": {
-            "User-Agent": "StreamBoxPlayer/1.0"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "السيرفر الاحتياطي",
-          "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "headers": {}
-        }
-      ]
-    },
-    {
-      "id": "ch_2",
-      "category_id": "featured",
-      "name": "قناة التجربة 2 (FHD)",
-      "logo": "https://via.placeholder.com/300x300/16213e/ffffff?text=CH+2",
-      "type": "hls",
-      "servers": [
+          "name": "سيرفر 2 (صوت وصورة - master)",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
         {
-          "name": "السيرفر الرئيسي",
-          "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "headers": {}
-        }
-      ]
-    },
-    {
-      "id": "ch_web_1",
-      "category_id": "live",
-      "name": "بث صفحة ويب تجريبي (WEB)",
-      "logo": "https://via.placeholder.com/300x300/0f3460/ffffff?text=WEB",
-      "type": "web",
-      "servers": [
-        {
-          "name": "المصدر الويب",
-          "url": "https://example.com",
-          "headers": {}
+          "name": "سيرفر 3 (فيديو فقط 720p)",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live2/video-720p50.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
         }
       ]
     }
