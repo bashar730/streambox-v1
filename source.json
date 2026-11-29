@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -24,24 +24,8 @@
       "type": "hls",
       "servers": [
         {
-          "name": "السيرفر الأساسي",
-          "url": "https://ameditv.ai.studio/api/proxy?url=https://www.syria-player.info/proxy.php?stream=live/bein1.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "bein_2",
-      "category_id": "bein",
-      "name": "beIN Sports 2 HD",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "السيرفر الأساسي",
-          "url": "https://ameditv.ai.studio/api/proxy?url=https://www.syria-player.info/proxy.php?stream=live/bein2.m3u8",
+          "name": "سيرفر 1 (الأساسي)",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live2/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -56,57 +40,20 @@
       "type": "hls",
       "servers": [
         {
-          "name": "السيرفر الأساسي",
+          "name": "سيرفر 1 (Syria Player مباشر)",
+          "url": "https://www.syria-player.info/proxy.php?stream=live/bein3.m3u8",
+          "headers": {
+            "Referer": "https://www.syria-player.info/",
+            "Origin": "https://www.syria-player.info",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (بروكسي AmediTV)",
           "url": "https://ameditv.ai.studio/api/proxy?url=https://www.syria-player.info/proxy.php?stream=live/bein3.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "bein_4",
-      "category_id": "bein",
-      "name": "beIN Sports 4 HD",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "السيرفر الأساسي",
-          "url": "https://ameditv.ai.studio/api/proxy?url=https://www.syria-player.info/proxy.php?stream=live/bein4.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "bein_5",
-      "category_id": "bein",
-      "name": "beIN Sports 5 HD",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "السيرفر الأساسي",
-          "url": "https://ameditv.ai.studio/api/proxy?url=https://www.syria-player.info/proxy.php?stream=live/bein5.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "bein_6",
-      "category_id": "bein",
-      "name": "beIN Sports 6 HD",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "السيرفر الأساسي",
-          "url": "https://ameditv.ai.studio/api/proxy?url=https://www.syria-player.info/proxy.php?stream=live/bein6.m3u8",
-          "headers": {
+            "Referer": "https://ameditv.ai.studio/",
+            "Origin": "https://ameditv.ai.studio",
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         }
