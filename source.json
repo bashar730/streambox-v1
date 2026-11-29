@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 10,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -13,7 +13,10 @@
     "startio_app_id": ""
   },
   "categories": [
-    { "id": "bein", "name": "باقة beIN Sports" }
+    {
+      "id": "bein",
+      "name": "باقة beIN Sports"
+    }
   ],
   "channels": [
     {
@@ -24,18 +27,41 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (صوت وصورة - master)",
+          "name": "السيرفر الأساسي",
           "url": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "bein_2",
+      "category_id": "bein",
+      "name": "beIN Sports 2 HD",
+      "logo": "",
+      "type": "hls",
+      "servers": [
         {
-          "name": "سيرفر 2 (بروكسي AmediTV)",
-          "url": "https://ameditv.ai.studio/api/proxy?url=https://www.syria-player.info/proxy.php?stream=live/bein1.m3u8",
+          "name": "السيرفر الأساسي",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
           "headers": {
-            "Referer": "https://ameditv.ai.studio/",
-            "Origin": "https://ameditv.ai.studio",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bein_3",
+      "category_id": "bein",
+      "name": "beIN Sports 3 HD",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "السيرفر الأساسي",
+          "url": "https://a2.tacokora.com/my-hls/333/index.m3u8?expires=1795968819&token=8ccca9c650ecd3c2a5e1a6b2d3580267",
+          "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         }
