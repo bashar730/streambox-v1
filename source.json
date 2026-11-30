@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -435,15 +435,15 @@
       ]
     },
     {
-      "id": "ch_21_763",
+      "id": "ch_21_510",
       "category_id": "matches_today",
-      "name": "Hhgavaan",
+      "name": "اسوسويزسط",
       "logo": "",
-      "type": "hls",
+      "type": "web",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN 2)",
-          "url": "https://65ddcb63cafd3.livekooravip.com/kooora/4eacf70fed72_hlv_hd?ts=1796075029&nonce=cgt21lw5&token=e105e6bbc51d014a0b7323fa13ca6e47&sid=438e2dbed2995fd3ca10b1b50b286455",
+          "name": "1s",
+          "url": "https://sup6.superaicenter.cfd/pages/ptltcttybqsg/index.html",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
