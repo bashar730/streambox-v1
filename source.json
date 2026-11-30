@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -444,6 +444,22 @@
         {
           "name": "1s",
           "url": "https://sup6.superaicenter.cfd/pages/ptltcttybqsg/index.html",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch_22_721",
+      "category_id": "matches_today",
+      "name": "Ggfcc",
+      "logo": "",
+      "type": "web",
+      "servers": [
+        {
+          "name": "Bvv",
+          "url": "https://web.dramalive.cc/",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
