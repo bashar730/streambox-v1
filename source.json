@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 23,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -460,6 +460,22 @@
         {
           "name": "Bvv",
           "url": "https://web.dramalive.cc/",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch_23_292",
+      "category_id": "matches_today",
+      "name": "Ffd",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "V",
+          "url": "https://sup6.superaicenter.cfd/pages/ptltcttybqsg/index.html",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
