@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 12,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -14,36 +14,24 @@
   },
   "categories": [
     {
-      "id": "bein",
-      "name": "باقة beIN Sports"
+      "id": "matches_today",
+      "name": "⚽ مباريات اليوم"
+    },
+    {
+      "id": "sports",
+      "name": "القنوات الرياضية"
     }
   ],
   "channels": [
     {
-      "id": "bein_1",
-      "category_id": "bein",
-      "name": "beIN Sports 1 HD",
+      "id": "ch_1_713",
+      "category_id": "matches_today",
+      "name": "غوز تبة × طرابزون سبور | 07:00 م",
       "logo": "",
       "type": "hls",
       "servers": [
         {
-          "name": "السيرفر الأساسي",
-          "url": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "bein_2",
-      "category_id": "bein",
-      "name": "beIN Sports 2 HD",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "السيرفر الأساسي",
+          "name": "سيرفر 1 (beIN 2)",
           "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -52,15 +40,63 @@
       ]
     },
     {
-      "id": "bein_3",
-      "category_id": "bein",
-      "name": "beIN Sports 3 HD",
+      "id": "ch_2_581",
+      "category_id": "matches_today",
+      "name": "ليتشي × أتالانتا | 08:30 م",
       "logo": "",
       "type": "hls",
       "servers": [
         {
-          "name": "السيرفر الأساسي",
-          "url": "https://a2.tacokora.com/my-hls/333/index.m3u8?expires=1795968819&token=8ccca9c650ecd3c2a5e1a6b2d3580267",
+          "name": "سيرفر 1 (Starzplay)",
+          "url": "https://example.com/starzplay1.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch_3_538",
+      "category_id": "matches_today",
+      "name": "بشكتاش × جلطة سراي | 09:00 م",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN 1)",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch_4_874",
+      "category_id": "matches_today",
+      "name": "كالياري × ميلان | 10:45 م",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (Starzplay)",
+          "url": "https://example.com/starzplay2.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch_5_590",
+      "category_id": "matches_today",
+      "name": "إسبانيول × خيتافي | 11:00 م",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN 2)",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
