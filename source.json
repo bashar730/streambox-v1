@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -34,6 +34,14 @@
           "name": "سيرفر 1 (beIN 2)",
           "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
           "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر تجريبي (الكأس 1)",
+          "url": "https://a13.kora-plus.li/live/kass1.m3u8?token=2ewZXNAZghQzuRS8XYzEjDAicrk&exp=1796051335",
+          "headers": {
+            "Referer": "https://kora-plus.li/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         }
