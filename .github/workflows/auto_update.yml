@@ -1,0 +1,27 @@
+name: Auto Update IPTV Channels
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run auto updater
+        run: python3 auto_updater.py
+      - name: Commit and push if changed
+        run: |
+          git config user.name "StreamBox Bot"
+          git config user.email "bot@streambox.local"
+          git diff --quiet source.json || (git add source.json && git commit -m "auto update channels" && git push)
