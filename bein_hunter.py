@@ -1,0 +1,191 @@
+import urllib.request, urllib.parse, re, html, json, os, ssl
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+SOURCE_FILE = os.path.join(BASE_DIR, "source.json")
+UA = "VLC/3.0.18 LibVLC/3.0.18"
+HEADERS = {"User-Agent": UA}
+CTX = ssl._create_unverified_context()
+
+TG_CHANNELS = ["iptv270", "m3u_free_iptv"]
+GITHUB_M3US = [
+    "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u",
+]
+
+FOREIGN_RE = re.compile(
+    r"\b(xtra|usa|us|esp|es|fr|france|tr|turk|turkey|de|uk|en|english|au|aus|nz|asia|indo|malay|thai|hk|pl|pt|it|br|nl|se|no|dk)\b",
+    re.I,
+)
+
+def fetch(url, timeout=8, max_bytes=None):
+    req = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
+        data = r.read(max_bytes) if max_bytes else r.read()
+        return data.decode("utf-8", "ignore")
+
+def normalize_bein(raw_name, require_ar=False):
+    low = raw_name.strip().lower()
+    if "bein" not in low or "sport" not in low or FOREIGN_RE.search(low):
+        return None
+    is_ar = bool(re.search(r"\b(ar|arabic|mena)\b|عرب", low))
+    if require_ar and not is_ar:
+        return None
+
+    qm = re.search(r"\b(4k|uhd|fhd|hd|sd|low|hevc)\b", low)
+    q = qm.group(1).upper() if qm else ""
+
+    m_prem = re.search(r"premium\s*(\d+)", low)
+    if m_prem and 1 <= int(m_prem.group(1)) <= 3:
+        n = int(m_prem.group(1))
+        return (f"auto_bein_prem_{n}", f"beIN Sports Premium {n}", q, 20 + n)
+
+    m_max = re.search(r"max\s*(\d+)", low)
+    if m_max and 1 <= int(m_max.group(1)) <= 4:
+        n = int(m_max.group(1))
+        return (f"auto_bein_max_{n}", f"beIN Sports Max {n}", q, 30 + n)
+
+    if "news" in low or "اخبار" in low or "إخبار" in low:
+        return ("auto_bein_news", "beIN Sports News", q, 40)
+
+    m_num = re.search(r"sports?\s*(?:hd|sd|fhd|4k|ar)?\s*(\d+)", low)
+    if m_num and 1 <= int(m_num.group(1)) <= 9:
+        n = int(m_num.group(1))
+        return (f"auto_bein_{n}", f"beIN Sports {n}", q, n)
+
+    return None
+
+def add_server(bucket, key, title, order, url, quality="", logo=""):
+    if key not in bucket:
+        bucket[key] = {"id": key, "name": title, "order": order, "logo": logo, "servers": [], "urls": set()}
+    if not bucket[key]["logo"] and logo.startswith("http"):
+        bucket[key]["logo"] = logo
+    if url in bucket[key]["urls"] or len(bucket[key]["servers"]) >= 5:
+        return
+    bucket[key]["urls"].add(url)
+    idx = len(bucket[key]["servers"]) + 1
+    label = f"سيرفر {idx} ({quality})" if quality else f"سيرفر {idx}"
+    bucket[key]["servers"].append({
+        "name": label,
+        "url": url,
+        "headers": {"User-Agent": UA},
+    })
+
+def hunt_telegram(bucket):
+    creds, seen = [], set()
+    for ch in TG_CHANNELS:
+        try:
+            page = html.unescape(fetch(f"https://t.me/s/{ch}", timeout=10))
+            for u in re.findall(r"https?://[^\s\"<>]+get\.php[^\s\"<>]+", page):
+                p = urllib.parse.urlparse(u.rstrip(".,;)]'\""))
+                qs = urllib.parse.parse_qs(p.query)
+                user, pw = qs.get("username", [""])[0], qs.get("password", [""])[0]
+                host = f"{p.scheme}://{p.netloc}"
+                if user and pw and (host, user, pw) not in seen:
+                    seen.add((host, user, pw))
+                    creds.append((host, user, pw))
+        except Exception as e:
+            print(f"[TG] @{ch} error: {e}")
+
+    print(f"[TG] Extracted {len(creds)} accounts. Scanning...")
+    live_hosts = 0
+    for host, user, pw in creds[:35]:
+        if live_hosts >= 3:
+            break
+        try:
+            api = f"{host}/player_api.php?username={urllib.parse.quote(user)}&password={urllib.parse.quote(pw)}"
+            info = json.loads(fetch(api, timeout=4)).get("user_info", {})
+            if str(info.get("status", "")).lower() != "active":
+                continue
+            cons = int(info.get("active_cons") or 0)
+            mx = int(info.get("max_connections") or 1)
+            if cons >= mx:
+                continue
+
+            streams = json.loads(fetch(api + "&action=get_live_streams", timeout=12))
+            if not isinstance(streams, list):
+                continue
+
+            matched = []
+            for s in streams:
+                res = normalize_bein(str(s.get("name", "")), require_ar=True)
+                if res and s.get("stream_id"):
+                    matched.append((res, s.get("stream_id"), str(s.get("stream_icon") or "")))
+            if not matched:
+                continue
+
+            sample_id = matched[0][1]
+            test_url = f"{host}/live/{urllib.parse.quote(user)}/{urllib.parse.quote(pw)}/{sample_id}.m3u8"
+            body = fetch(test_url, timeout=6, max_bytes=300)
+            if "#EXTM3U" not in body:
+                continue
+
+            live_hosts += 1
+            print(f"[TG OK] {host} ({cons}/{mx}) -> {len(matched)} Arabic beIN streams")
+            for (key, title, q, order), sid, logo in matched:
+                m3u8 = f"{host}/live/{urllib.parse.quote(user)}/{urllib.parse.quote(pw)}/{sid}.m3u8"
+                add_server(bucket, key, title, order, m3u8, q, logo)
+        except Exception:
+            pass
+
+def hunt_github(bucket):
+    for m3u_url in GITHUB_M3US:
+        try:
+            lines = fetch(m3u_url, timeout=10).splitlines()
+            for i, l in enumerate(lines):
+                if not l.startswith("#EXTINF"):
+                    continue
+                name = l.split(",")[-1].strip()
+                res = normalize_bein(name, require_ar=False)
+                if not res:
+                    continue
+                logo_m = re.search(r'tvg-logo="([^"]+)"', l)
+                logo = logo_m.group(1) if logo_m else ""
+                for j in range(i + 1, min(i + 4, len(lines))):
+                    if lines[j].startswith("http"):
+                        link = lines[j].strip()
+                        try:
+                            body = fetch(link, timeout=5, max_bytes=250)
+                            if "#EXTM3U" in body:
+                                key, title, q, order = res
+                                add_server(bucket, key, title, order, link, q or "GH", logo)
+                                print(f"[GH OK] {title} -> {link[:55]}")
+                        except Exception:
+                            pass
+                        break
+        except Exception as e:
+            print(f"[GH] error: {e}")
+
+def main():
+    bucket = {}
+    hunt_telegram(bucket)
+    hunt_github(bucket)
+
+    if not bucket:
+        print("[!] No live HLS beIN servers found this run; keeping existing source.json unchanged.")
+        return
+
+    with open(SOURCE_FILE, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    existing = [c for c in data.get("channels", []) if not str(c.get("id", "")).startswith("auto_bein_")]
+    bein_channels = []
+    for item in sorted(bucket.values(), key=lambda x: x["order"]):
+        bein_channels.append({
+            "id": item["id"],
+            "category_id": "sports",
+            "name": item["name"],
+            "logo": item["logo"],
+            "type": "hls",
+            "servers": item["servers"],
+        })
+
+    data["channels"] = bein_channels + existing
+    if isinstance(data.get("version"), int):
+        data["version"] += 1
+
+    with open(SOURCE_FILE, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+    print(f"\n[✓] Saved {len(bein_channels)} live beIN Sports HLS channels to source.json!")
+
+if __name__ == "__main__":
+    main()
