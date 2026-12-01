@@ -1,1 +1,5 @@
+
+
+BEIN TEST WEB|https://25.pinkshooters.com/bein-sports-hd-2/|web
+BEIN TEST HLS|https://a.korax90.co/my-hls/222/index.m3u8?expires=1796078903&token=70b906ce0911417f1cb2844d8fa9b830|hls
 beIN Sports | https://alkorra.com/ | web

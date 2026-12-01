@@ -261,7 +261,7 @@ def main():
     with open(SOURCE_FILE, "r", encoding="utf-8") as f:
         data = json.load(f)
 
-    new_channels = []
+    new_channels = [ch for ch in data.get("channels", []) if not str(ch.get("id","")).startswith(("match_", "sport_"))]
 
     # قسم مباريات اليوم
     for i, m in enumerate(matches[:12], start=1):
