@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -27,6 +27,22 @@
     }
   ],
   "channels": [
+    {
+      "id": "manual_ch1",
+      "category_id": "sports",
+      "name": "قناة البث المباشر",
+      "logo": "",
+      "type": "web",
+      "servers": [
+        {
+          "name": "سيرفر 1",
+          "url": "https://zoo6.zoomorange.shop/pages/ptltcttybqsg/index.html",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
     {
       "id": "ch_21_510",
       "category_id": "matches_today",
