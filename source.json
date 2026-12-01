@@ -1,5 +1,5 @@
 {
-  "version": 40,
+  "version": 41,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -26,5 +26,450 @@
       "name": "أخبار"
     }
   ],
-  "channels": []
+  "channels": [
+    {
+      "id": "auto_bein_1",
+      "category_id": "sports",
+      "name": "beIN Sports 1",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports1.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (مباشر)",
+          "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://s.only4.tv/5588/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 3 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/25106.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 4 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/25106.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_2",
+      "category_id": "sports",
+      "name": "beIN Sports 2",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports2.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        },
+        {
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 3 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/25107.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 4 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/25107.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_3",
+      "category_id": "sports",
+      "name": "beIN Sports 3",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports3.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (مباشر)",
+          "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/25108.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 3 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/25108.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_4",
+      "category_id": "sports",
+      "name": "beIN Sports 4",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports4.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/25110.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/25110.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_5",
+      "category_id": "sports",
+      "name": "beIN Sports 5",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports5.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/25109.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/25109.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_6",
+      "category_id": "sports",
+      "name": "beIN Sports 6",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports6.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (مباشر)",
+          "url": "http://s.only4.tv/5593/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/25111.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 3 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/25111.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_7",
+      "category_id": "sports",
+      "name": "beIN Sports 7",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports7.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/25112.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/25112.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_8",
+      "category_id": "sports",
+      "name": "beIN Sports 8",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports8.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/58396.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/58396.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_9",
+      "category_id": "sports",
+      "name": "beIN Sports 9",
+      "logo": "https://docdog.top/logo/countries/bein/beinsports9.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://fastly.live.brightcove.com/6386122937112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjYzODYxMjI5MzcxMTIifQ.HPPHHVyUxLnEyCqaO6AP7j1iCOBrMGE-zTe-7mV1-24/playlist-hls.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/58397.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 3 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/58397.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_prem_1",
+      "category_id": "sports",
+      "name": "beIN Sports Premium 1",
+      "logo": "https://docdog.top/logo/countries/bein/BEINSPORTSPREMIUM.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/25118.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/25118.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_prem_2",
+      "category_id": "sports",
+      "name": "beIN Sports Premium 2",
+      "logo": "https://docdog.top/logo/countries/bein/BEINSPORTSPREMIUM2.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/25119.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/25119.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_prem_3",
+      "category_id": "sports",
+      "name": "beIN Sports Premium 3",
+      "logo": "https://docdog.top/logo/countries/bein/BEINSPORTSPREMIUM3.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/25120.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/25120.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_max_1",
+      "category_id": "sports",
+      "name": "beIN Sports Max 1",
+      "logo": "https://docdog.top/logo/countries/bein/bein-sports-1-max-mea.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/49563.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/49563.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_max_2",
+      "category_id": "sports",
+      "name": "beIN Sports Max 2",
+      "logo": "https://docdog.top/logo/countries/bein/bein-sports-2-max-mea.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/49564.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/49564.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_max_3",
+      "category_id": "sports",
+      "name": "beIN Sports Max 3",
+      "logo": "https://docdog.top/logo/countries/bein/bein-sports-3-max-mea.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/49565.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/49565.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_max_4",
+      "category_id": "sports",
+      "name": "beIN Sports Max 4",
+      "logo": "https://docdog.top/logo/countries/bein/bein-sports-4-max-mea.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/49566.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/49566.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_news",
+      "category_id": "sports",
+      "name": "beIN Sports News",
+      "logo": "https://docdog.top/logo/countries/bein/BEINSPORTSNEWS.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (فردي)",
+          "url": "http://31.43.191.142:8880/live/3351780994609/e4283413b5f8/25117.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 2 (فردي)",
+          "url": "http://31.43.191.142:8080/live/3351780994609/e4283413b5f8/25117.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    }
+  ]
 }
