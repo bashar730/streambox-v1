@@ -1,5 +1,5 @@
 {
-  "version": 27,
+  "version": 28,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -476,22 +476,6 @@
         {
           "name": "V",
           "url": "https://sup6.superaicenter.cfd/pages/ptltcttybqsg/index.html",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ch_24_364",
-      "category_id": "matches_today",
-      "name": "الجزيرة",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1",
-          "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796105203/ei/kw8Oa63oK_T11PIPtsPR4AM/ip/151.115.45.222/id/bNyUyrR0PHo.5/itag/91/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D139/sgovp/gir%3Dyes%3Bitag%3D160/rqh/1/hls_chunk_host/rr2---sn-2of5f5-5p.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/gcr/pl/bui/AZFAFb-jXaFfU1uYd_87d-6I1IM9Du8pG6JaoFChJKA5ao42mECW0bzLGOOnRC3eGOBIrh2wSppRzJYd/spc/nfZ8Zvs0aoalGRgI2mYHx4nMIxbqheH6-vXhaxSSa-uHUDJah7n4daoILjwmHh_wpV-L9p3bjg/vprv/1/ns/YzTwinbVnAZtndVSh4hD9vMa/reg/0/playlist_type/DVR/met/1796083605,/mh/dN/mm/44/mn/sn-2of5f5-5p/ms/lva/mv/u/mvi/2/pl/24/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52338434/n/ryFryfp25zimkSDM/mt/1796083132/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,gcr,bui,spc,vprv,ns,reg,playlist_type/sig/AE0s2JYwRgIhALoMueLIM05i3F9Q_YjnplDsM1I5rAFX_kmKnQi8FEyuAiEAygMzAYBF8bY1mzjUi2RAm-TZ2chUAhI1m7K2QfYt7ZY%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgeykqafB4D3Q4eeXqhDedmLTYKmh7UoTY6wfMAIBC_IQCIBn9P5r76BNwvxlac4ZE3bj0keNo101vwJFKL9GFR96s/playlist/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
