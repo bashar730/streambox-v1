@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -883,6 +883,22 @@
           "url": "https://zoo6.zoomorange.shop/pages/ptltcttybqsg/index.html",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) Chrome/126 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch_46_473",
+      "category_id": "matches_today",
+      "name": "بارين",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN 1)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         }
       ]
