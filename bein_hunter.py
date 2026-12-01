@@ -1,4 +1,4 @@
-import urllib.request, urllib.parse, re, html, json, os, ssl
+import urllib.request, urllib.parse, re, html, json, os, ssl, subprocess
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 SOURCE_FILE = os.path.join(BASE_DIR, "source.json")
@@ -15,6 +15,7 @@ FOREIGN_RE = re.compile(
     r"\b(xtra|usa|us|esp|es|fr|france|tr|turk|turkey|de|uk|en|english|au|aus|nz|asia|indo|malay|thai|hk|pl|pt|it|br|nl|se|no|dk)\b",
     re.I,
 )
+BAD_URL_RE = re.compile(r"(xtra|amagi|localnow|pluto\.tv|rakuten|plex\.tv|samsung)", re.I)
 
 def fetch(url, timeout=8, max_bytes=None):
     req = urllib.request.Request(url, headers=HEADERS)
@@ -54,6 +55,8 @@ def normalize_bein(raw_name, require_ar=False):
     return None
 
 def add_server(bucket, key, title, order, url, quality="", logo=""):
+    if BAD_URL_RE.search(url):
+        return
     if key not in bucket:
         bucket[key] = {"id": key, "name": title, "order": order, "logo": logo, "servers": [], "urls": set()}
     if not bucket[key]["logo"] and logo.startswith("http"):
@@ -142,6 +145,8 @@ def hunt_github(bucket):
                 for j in range(i + 1, min(i + 4, len(lines))):
                     if lines[j].startswith("http"):
                         link = lines[j].strip()
+                        if BAD_URL_RE.search(link):
+                            break
                         try:
                             body = fetch(link, timeout=5, max_bytes=250)
                             if "#EXTM3U" in body:
@@ -154,13 +159,32 @@ def hunt_github(bucket):
         except Exception as e:
             print(f"[GH] error: {e}")
 
+def preserve_previous_bein():
+    try:
+        with open(SOURCE_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if any(str(c.get("id", "")).startswith("auto_bein_") for c in data.get("channels", [])):
+            return
+        prev_raw = subprocess.check_output(
+            ["git", "show", "HEAD:source.json"], cwd=BASE_DIR, stderr=subprocess.DEVNULL
+        ).decode("utf-8", "ignore")
+        prev_bein = [c for c in json.loads(prev_raw).get("channels", []) if str(c.get("id", "")).startswith("auto_bein_")]
+        if prev_bein:
+            data["channels"] = prev_bein + data.get("channels", [])
+            with open(SOURCE_FILE, "w", encoding="utf-8") as f:
+                json.dump(data, f, ensure_ascii=False, indent=2)
+            print(f"[✓] Preserved {len(prev_bein)} previous beIN channels from HEAD.")
+    except Exception as e:
+        print(f"[!] Preserve skipped: {e}")
+
 def main():
     bucket = {}
     hunt_telegram(bucket)
     hunt_github(bucket)
 
     if not bucket:
-        print("[!] No live HLS beIN servers found this run; keeping existing source.json unchanged.")
+        print("[!] No live HLS beIN servers found this run; preserving existing channels.")
+        preserve_previous_bein()
         return
 
     with open(SOURCE_FILE, "r", encoding="utf-8") as f:

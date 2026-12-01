@@ -20,6 +20,8 @@ jobs:
           python-version: '3.11'
       - name: Run auto updater
         run: python3 auto_updater.py
+      - name: Run beIN Sports hunter
+        run: python3 bein_hunter.py
       - name: Commit and push if changed
         run: |
           git config user.name "StreamBox Bot"
