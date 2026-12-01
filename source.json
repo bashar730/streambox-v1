@@ -1,5 +1,5 @@
 {
-  "version": 33,
+  "version": 34,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -560,6 +560,22 @@
           "url": "https://zoo6.zoomorange.shop/pages/ptltcttybqsg/index.html",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "news_aj_web",
+      "category_id": "news",
+      "name": "الجزيرة (الموقع الرسمي)",
+      "logo": "",
+      "type": "web",
+      "servers": [
+        {
+          "name": "الموقع الرسمي",
+          "url": "https://zoo6.zoomorange.shop/pages/ptltcttybqsg/index.html",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 13; Mobile) Chrome/126 Mobile Safari/537.36"
           }
         }
       ]
