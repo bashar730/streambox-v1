@@ -1,10 +1,16 @@
-import urllib.request, urllib.parse, re, html, json, os, ssl, subprocess
+import urllib.request, urllib.parse, re, html, json, os, ssl, subprocess, time, base64
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 SOURCE_FILE = os.path.join(BASE_DIR, "source.json")
-UA = "VLC/3.0.18 LibVLC/3.0.18"
-HEADERS = {"User-Agent": UA}
+
+VLC_UA = "VLC/3.0.18 LibVLC/3.0.18"
+CHROME_UA = "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36"
 CTX = ssl._create_unverified_context()
+
+# أضف هنا أي موقع يستخدم قالب AlbaPlayer لتجميع السيرفرات منه تلقائياً
+ALBA_SITES = [
+    {"name": "يلا شوت", "base": "https://new.yallashootstream.com", "path": "albaplayer/sports-{n}/", "range": range(1, 10)},
+]
 
 TG_CHANNELS = ["iptv270", "m3u_free_iptv"]
 GITHUB_M3US = [
@@ -16,12 +22,52 @@ FOREIGN_RE = re.compile(
     re.I,
 )
 BAD_URL_RE = re.compile(r"(xtra|amagi|localnow|pluto\.tv|rakuten|plex\.tv|samsung)", re.I)
+Q_RANK = {"LOW": 0, "SD": 1, "HD": 2, "": 3, "FHD": 4, "HEVC": 5, "4K": 6, "UHD": 6}
 
-def fetch(url, timeout=8, max_bytes=None):
-    req = urllib.request.Request(url, headers=HEADERS)
+def fetch(url, timeout=8, max_bytes=None, headers=None):
+    hdrs = headers or {"User-Agent": VLC_UA}
+    req = urllib.request.Request(url, headers=hdrs)
     with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
         data = r.read(max_bytes) if max_bytes else r.read()
         return data.decode("utf-8", "ignore")
+
+def try_b64(s):
+    s = s.strip()
+    pad = "=" * ((4 - len(s) % 4) % 4)
+    for fn in (base64.b64decode, base64.urlsafe_b64decode):
+        try:
+            out = fn(s + pad).decode("utf-8", "ignore")
+            if "http" in out or "m3u8" in out:
+                return out
+        except Exception:
+            pass
+    return None
+
+def extract_alba_urls(txt):
+    found = []
+    def push(u):
+        u = u.strip().rstrip(".,;)]'\"\\")
+        if u.startswith("http") and ".m3u8" in u.lower() and u not in found:
+            found.append(u)
+
+    for attr in ("data-src", "data-sources", "data-link"):
+        for m in re.findall(rf'{attr}=["\']([^"\']+)["\']', txt, re.I):
+            raw = html.unescape(m).replace("\\/", "/")
+            dec = try_b64(raw)
+            blob = dec if dec else raw
+            for u in re.findall(r"https?://[^\s\"'<>\\,]+", blob):
+                push(u)
+
+    for b in set(re.findall(r"aHR0c[A-Za-z0-9+/=_-]{10,}", txt)):
+        dec = try_b64(b)
+        if dec:
+            for u in re.findall(r"https?://[^\s\"'<>\\,]+", dec):
+                push(u)
+
+    for u in re.findall(r"https?://[^\s\"'<>\\,]+\.m3u8[^\s\"'<>\\,]*", txt):
+        push(u)
+
+    return found
 
 def normalize_bein(raw_name, require_ar=False):
     low = raw_name.strip().lower()
@@ -54,23 +100,61 @@ def normalize_bein(raw_name, require_ar=False):
 
     return None
 
-def add_server(bucket, key, title, order, url, quality="", logo=""):
+def add_server(bucket, key, title, order, url, tier, quality="", tag="", ms=999, logo="", headers=None):
     if BAD_URL_RE.search(url):
         return
     if key not in bucket:
-        bucket[key] = {"id": key, "name": title, "order": order, "logo": logo, "servers": [], "urls": set()}
+        bucket[key] = {"id": key, "name": title, "order": order, "logo": logo, "raw": [], "urls": set()}
     if not bucket[key]["logo"] and logo.startswith("http"):
         bucket[key]["logo"] = logo
-    if url in bucket[key]["urls"] or len(bucket[key]["servers"]) >= 5:
+    if url in bucket[key]["urls"]:
         return
     bucket[key]["urls"].add(url)
-    idx = len(bucket[key]["servers"]) + 1
-    label = f"سيرفر {idx} ({quality})" if quality else f"سيرفر {idx}"
-    bucket[key]["servers"].append({
-        "name": label,
-        "url": url,
-        "headers": {"User-Agent": UA},
-    })
+    qr = Q_RANK.get(quality, 3)
+    hdrs = headers or {"User-Agent": VLC_UA}
+    bucket[key]["raw"].append(((tier, qr, ms), quality, tag, url, hdrs))
+
+def hunt_albaplayer(bucket):
+    for site in ALBA_SITES:
+        base = site["base"].rstrip("/")
+        stream_hdrs = {"User-Agent": CHROME_UA, "Referer": base + "/", "Origin": base}
+        page_hdrs = {"User-Agent": CHROME_UA, "Referer": base + "/"}
+        for n in site["range"]:
+            candidates = []
+            for serv in (1, 2, 3):
+                page_url = f"{base}/{site['path'].format(n=n)}?serv={serv}"
+                try:
+                    txt = fetch(page_url, timeout=7, headers=page_hdrs)
+                    for u in extract_alba_urls(txt):
+                        if u not in candidates:
+                            candidates.append(u)
+                    if serv == 1 and "serv=2" not in txt:
+                        break
+                except Exception:
+                    if serv == 1:
+                        break
+
+            for link in candidates:
+                try:
+                    t0 = time.time()
+                    body = fetch(link, timeout=6, max_bytes=300, headers=stream_hdrs)
+                    ms = int((time.time() - t0) * 1000)
+                    if "#EXTM3U" in body:
+                        add_server(
+                            bucket,
+                            f"auto_bein_{n}",
+                            f"beIN Sports {n}",
+                            n,
+                            link,
+                            tier=0,
+                            quality="",
+                            tag=site["name"],
+                            ms=ms,
+                            headers=stream_hdrs,
+                        )
+                        print(f"[ALBA OK] {site['name']} | beIN Sports {n} ({ms}ms) -> {link[:60]}")
+                except Exception:
+                    pass
 
 def hunt_telegram(bucket):
     creds, seen = [], set()
@@ -88,22 +172,33 @@ def hunt_telegram(bucket):
         except Exception as e:
             print(f"[TG] @{ch} error: {e}")
 
-    print(f"[TG] Extracted {len(creds)} accounts. Scanning...")
-    live_hosts = 0
-    for host, user, pw in creds[:35]:
-        if live_hosts >= 3:
-            break
+    print(f"[TG] Extracted {len(creds)} accounts. Filtering active & multi-connection...")
+    active_list = []
+    for host, user, pw in creds[:45]:
         try:
             api = f"{host}/player_api.php?username={urllib.parse.quote(user)}&password={urllib.parse.quote(pw)}"
-            info = json.loads(fetch(api, timeout=4)).get("user_info", {})
+            info = json.loads(fetch(api, timeout=3.5)).get("user_info", {})
             if str(info.get("status", "")).lower() != "active":
                 continue
             cons = int(info.get("active_cons") or 0)
             mx = int(info.get("max_connections") or 1)
             if cons >= mx:
                 continue
+            tier = 1 if mx >= 2 else 3
+            active_list.append((tier, cons - mx, host, user, pw, cons, mx))
+        except Exception:
+            pass
 
-            streams = json.loads(fetch(api + "&action=get_live_streams", timeout=12))
+    active_list.sort(key=lambda x: (x[0], x[1]))
+    print(f"[TG] Active free accounts: {len(active_list)} (multi: {sum(1 for x in active_list if x[0] == 1)})")
+
+    live_hosts = 0
+    for tier, _, host, user, pw, cons, mx in active_list:
+        if live_hosts >= 3:
+            break
+        try:
+            api = f"{host}/player_api.php?username={urllib.parse.quote(user)}&password={urllib.parse.quote(pw)}"
+            streams = json.loads(fetch(api + "&action=get_live_streams", timeout=10))
             if not isinstance(streams, list):
                 continue
 
@@ -115,17 +210,21 @@ def hunt_telegram(bucket):
             if not matched:
                 continue
 
+            matched.sort(key=lambda x: Q_RANK.get(x[0][2], 3))
             sample_id = matched[0][1]
             test_url = f"{host}/live/{urllib.parse.quote(user)}/{urllib.parse.quote(pw)}/{sample_id}.m3u8"
-            body = fetch(test_url, timeout=6, max_bytes=300)
+            t0 = time.time()
+            body = fetch(test_url, timeout=5, max_bytes=300)
+            ms = int((time.time() - t0) * 1000)
             if "#EXTM3U" not in body:
                 continue
 
             live_hosts += 1
-            print(f"[TG OK] {host} ({cons}/{mx}) -> {len(matched)} Arabic beIN streams")
+            tag = f"متعدد {cons}/{mx}" if mx >= 2 else "فردي"
+            print(f"[TG OK] {host} ({cons}/{mx}, {ms}ms) -> {len(matched)} Arabic beIN streams")
             for (key, title, q, order), sid, logo in matched:
                 m3u8 = f"{host}/live/{urllib.parse.quote(user)}/{urllib.parse.quote(pw)}/{sid}.m3u8"
-                add_server(bucket, key, title, order, m3u8, q, logo)
+                add_server(bucket, key, title, order, m3u8, tier, q, tag, ms, logo)
         except Exception:
             pass
 
@@ -148,11 +247,13 @@ def hunt_github(bucket):
                         if BAD_URL_RE.search(link):
                             break
                         try:
+                            t0 = time.time()
                             body = fetch(link, timeout=5, max_bytes=250)
+                            ms = int((time.time() - t0) * 1000)
                             if "#EXTM3U" in body:
                                 key, title, q, order = res
-                                add_server(bucket, key, title, order, link, q or "GH", logo)
-                                print(f"[GH OK] {title} -> {link[:55]}")
+                                add_server(bucket, key, title, order, link, 2, q, "مباشر", ms, logo)
+                                print(f"[GH OK] {title} ({ms}ms) -> {link[:50]}")
                         except Exception:
                             pass
                         break
@@ -179,6 +280,7 @@ def preserve_previous_bein():
 
 def main():
     bucket = {}
+    hunt_albaplayer(bucket)
     hunt_telegram(bucket)
     hunt_github(bucket)
 
@@ -193,13 +295,19 @@ def main():
     existing = [c for c in data.get("channels", []) if not str(c.get("id", "")).startswith("auto_bein_")]
     bein_channels = []
     for item in sorted(bucket.values(), key=lambda x: x["order"]):
+        item["raw"].sort(key=lambda x: x[0])
+        servers = []
+        for idx, (_, q, tag, url, hdrs) in enumerate(item["raw"][:8], start=1):
+            parts = [p for p in (tag, q) if p]
+            label = f"سيرفر {idx} ({' | '.join(parts)})" if parts else f"سيرفر {idx}"
+            servers.append({"name": label, "url": url, "headers": hdrs})
         bein_channels.append({
             "id": item["id"],
             "category_id": "sports",
             "name": item["name"],
             "logo": item["logo"],
             "type": "hls",
-            "servers": item["servers"],
+            "servers": servers,
         })
 
     data["channels"] = bein_channels + existing
@@ -209,7 +317,7 @@ def main():
     with open(SOURCE_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
-    print(f"\n[✓] Saved {len(bein_channels)} live beIN Sports HLS channels to source.json!")
+    print(f"\n[✓] Saved {len(bein_channels)} live beIN Sports HLS channels (AlbaPlayer + TG + GH)!")
 
 if __name__ == "__main__":
     main()
