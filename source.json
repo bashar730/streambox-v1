@@ -61,6 +61,15 @@
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
+        },
+        {
+          "name": "سيرفر ويب (DramaLive Web)",
+          "type": "web",
+          "url": "https://web.dramalive.cc/",
+          "headers": {
+            "Referer": "https://web.dramalive.cc/",
+            "Origin": "https://web.dramalive.cc"
+          }
         }
       ]
     },
