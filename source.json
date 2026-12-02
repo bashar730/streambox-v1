@@ -92,13 +92,6 @@
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
-        },
-        {
-          "name": "سيرفر 8 (احتياطي HD)",
-          "url": "http://airmaxproo.com.tr:80/live/6Husgh2410/81335359089858/262711.m3u8",
-          "headers": {
-            "User-Agent": "IPTVSmartersPro"
-          }
         }
       ]
     },
@@ -123,13 +116,6 @@
           "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        },
-        {
-          "name": "سيرفر 3 (احتياطي HD)",
-          "url": "http://airmaxproo.com.tr:80/live/6Husgh2410/81335359089858/262712.m3u8",
-          "headers": {
-            "User-Agent": "IPTVSmartersPro"
           }
         }
       ]
@@ -156,13 +142,6 @@
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
-        },
-        {
-          "name": "سيرفر 3 (احتياطي HD)",
-          "url": "http://airmaxproo.com.tr:80/live/6Husgh2410/81335359089858/262701.m3u8",
-          "headers": {
-            "User-Agent": "IPTVSmartersPro"
-          }
         }
       ]
     },
@@ -181,13 +160,6 @@
             "Referer": "https://new.yallashootstream.com/",
             "Origin": "https://new.yallashootstream.com"
           }
-        },
-        {
-          "name": "سيرفر 2 (احتياطي HD)",
-          "url": "http://airmaxproo.com.tr:80/live/6Husgh2410/81335359089858/262702.m3u8",
-          "headers": {
-            "User-Agent": "IPTVSmartersPro"
-          }
         }
       ]
     },
@@ -205,13 +177,6 @@
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
             "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (احتياطي HD)",
-          "url": "http://airmaxproo.com.tr:80/live/6Husgh2410/81335359089858/262703.m3u8",
-          "headers": {
-            "User-Agent": "IPTVSmartersPro"
           }
         }
       ]
@@ -238,13 +203,6 @@
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
-        },
-        {
-          "name": "سيرفر 3 (احتياطي HD)",
-          "url": "http://airmaxproo.com.tr:80/live/6Husgh2410/81335359089858/262704.m3u8",
-          "headers": {
-            "User-Agent": "IPTVSmartersPro"
-          }
         }
       ]
     },
@@ -263,13 +221,6 @@
             "Referer": "https://new.yallashootstream.com/",
             "Origin": "https://new.yallashootstream.com"
           }
-        },
-        {
-          "name": "سيرفر 2 (احتياطي HD)",
-          "url": "http://airmaxproo.com.tr:80/live/6Husgh2410/81335359089858/262705.m3u8",
-          "headers": {
-            "User-Agent": "IPTVSmartersPro"
-          }
         }
       ]
     },
@@ -287,13 +238,6 @@
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
             "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (احتياطي HD)",
-          "url": "http://airmaxproo.com.tr:80/live/6Husgh2410/81335359089858/262706.m3u8",
-          "headers": {
-            "User-Agent": "IPTVSmartersPro"
           }
         }
       ]
@@ -321,13 +265,6 @@
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
             "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 3 (احتياطي HD)",
-          "url": "http://airmaxproo.com.tr:80/live/6Husgh2410/81335359089858/262707.m3u8",
-          "headers": {
-            "User-Agent": "IPTVSmartersPro"
           }
         }
       ]
