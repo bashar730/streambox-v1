@@ -1,5 +1,5 @@
 {
-  "version": 44,
+  "version": 47,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -31,18 +31,27 @@
       "id": "auto_bein_1",
       "category_id": "sports",
       "name": "beIN Sports 1",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-1.png",
+      "logo": "",
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (مباشر)",
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch1/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        },
+        {
+          "name": "سيرفر 2 (مباشر)",
           "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
         },
         {
-          "name": "سيرفر 2 (مباشر)",
+          "name": "سيرفر 3 (مباشر)",
           "url": "http://s.only4.tv/5588/index.m3u8",
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
@@ -54,7 +63,7 @@
       "id": "auto_bein_2",
       "category_id": "sports",
       "name": "beIN Sports 2",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-2.png",
+      "logo": "",
       "type": "hls",
       "servers": [
         {
@@ -79,11 +88,20 @@
       "id": "auto_bein_3",
       "category_id": "sports",
       "name": "beIN Sports 3",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-3-517e8a74a2.png",
+      "logo": "",
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (مباشر)",
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch3/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        },
+        {
+          "name": "سيرفر 2 (مباشر)",
           "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
@@ -92,17 +110,98 @@
       ]
     },
     {
-      "id": "auto_bein_6",
+      "id": "auto_bein_4",
       "category_id": "sports",
-      "name": "beIN Sports 6",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-6.png",
+      "name": "beIN Sports 4",
+      "logo": "",
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (مباشر)",
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch4/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_5",
+      "category_id": "sports",
+      "name": "beIN Sports 5",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://cqwiubbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_6",
+      "category_id": "sports",
+      "name": "beIN Sports 6",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch6/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        },
+        {
+          "name": "سيرفر 2 (مباشر)",
           "url": "http://s.only4.tv/5593/index.m3u8",
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_7",
+      "category_id": "sports",
+      "name": "beIN Sports 7",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch7/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_8",
+      "category_id": "sports",
+      "name": "beIN Sports 8",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch8/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
           }
         }
       ]
@@ -115,8 +214,8 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://fastly.live.brightcove.com/6386122937112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjYzODYxMjI5MzcxMTIifQ.HPPHHVyUxLnEyCqaO6AP7j1iCOBrMGE-zTe-7mV1-24/playlist-hls.m3u8",
+          "name": "سيرفر 1 (يلا شوت - متعدد الجودات | SD)",
+          "url": "https://fastly.live.brightcove.com/6403055025112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjY0MDMwNTUwMjUxMTIifQ.Csg7lrJRiTyrEmve4yHdrm4fs715JRMK6TTz7YvCg1c/playlist-hls.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -147,6 +246,14 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
+          "type": "hls",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
         }
       ]
     },
@@ -169,6 +276,14 @@
           "name": "سيرفر 2 (BEIN TEST WEB)",
           "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
+          "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -197,6 +312,14 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
+          "type": "hls",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
         }
       ]
     },
@@ -222,6 +345,14 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
+          "type": "hls",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
         }
       ]
     },
@@ -233,35 +364,12 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
+          "name": "سيرفر 1 (يلا شوت - متعدد الجودات | SD)",
+          "url": "https://fastly.live.brightcove.com/6386122937112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjYzODYxMjI5MzcxMTIifQ.HPPHHVyUxLnEyCqaO6AP7j1iCOBrMGE-zTe-7mV1-24/playlist-hls.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 3 (beIN Sports 1 France ()",
-          "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
           }
         }
       ]
@@ -274,35 +382,12 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch4/live/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 3 (beIN Sports 1 France ()",
-          "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
           }
         }
       ]
@@ -315,35 +400,19 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch6/live/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://s.only4.tv/5593/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 3 (beIN Sports 1 France ()",
-          "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
         }
       ]
@@ -356,35 +425,12 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://cqwiubbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 3 (beIN Sports 1 France ()",
-          "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
           }
         }
       ]
@@ -397,35 +443,12 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch8/live/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 3 (beIN Sports 1 France ()",
-          "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
           }
         }
       ]
@@ -438,35 +461,19 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch3/live/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 3 (beIN Sports 1 France ()",
-          "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
         }
       ]
@@ -479,35 +486,12 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch7/live/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 3 (beIN Sports 1 France ()",
-          "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
           }
         }
       ]
@@ -520,35 +504,19 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 3 (beIN Sports 1 France ()",
-          "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
         }
       ]
@@ -561,35 +529,26 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch1/live/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
         },
         {
-          "name": "سيرفر 3 (beIN Sports 1 France ()",
-          "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-          "type": "hls",
+          "name": "سيرفر 3 (مباشر)",
+          "url": "http://s.only4.tv/5588/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
         }
       ]
@@ -602,35 +561,26 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch1/live/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
         },
         {
-          "name": "سيرفر 3 (beIN Sports 1 France ()",
-          "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-          "type": "hls",
+          "name": "سيرفر 3 (مباشر)",
+          "url": "http://s.only4.tv/5588/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
         }
       ]
@@ -643,35 +593,12 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://cqwiubbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 3 (beIN Sports 1 France ()",
-          "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
           }
         }
       ]
@@ -684,35 +611,19 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch6/live/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://s.only4.tv/5593/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 3 (beIN Sports 1 France ()",
-          "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
         }
       ]
@@ -736,6 +647,14 @@
           "name": "سيرفر 2 (BEIN TEST WEB)",
           "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
+          "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -764,6 +683,14 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
+          "type": "hls",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
         }
       ]
     },
@@ -786,6 +713,14 @@
           "name": "سيرفر 2 (BEIN TEST WEB)",
           "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
+          "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -814,6 +749,14 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
+        },
+        {
+          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
+          "type": "hls",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
         }
       ]
     },
@@ -836,6 +779,14 @@
           "name": "سيرفر 2 (BEIN TEST WEB)",
           "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
+          "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -893,6 +844,22 @@
     {
       "id": "sport_4",
       "category_id": "sports",
+      "name": "بث مباشر 3 (720p50)",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر مباشر (مفتوح)",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sport_5",
+      "category_id": "sports",
       "name": "beIN Sports 1 France (720p)",
       "logo": "https://i.imgur.com/Vtk2cGI.png",
       "type": "hls",
@@ -907,31 +874,15 @@
       ]
     },
     {
-      "id": "sport_5",
-      "category_id": "sports",
-      "name": "Al Iraqia Sport (720p)",
-      "logo": "https://i.imgur.com/DrrlxTO.png",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
       "id": "sport_6",
       "category_id": "sports",
-      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/fBpLsbC.png",
+      "name": "beIN SPORTS XTRA en Espanol (1080p)",
+      "logo": "https://i.imgur.com/V562tpO.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -957,6 +908,22 @@
     {
       "id": "sport_8",
       "category_id": "sports",
+      "name": "Al Iraqia Sport (720p)",
+      "logo": "https://i.imgur.com/DrrlxTO.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر مباشر (مفتوح)",
+          "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sport_9",
+      "category_id": "sports",
       "name": "Bahrain Sports 2 (720p) [Not 24/7]",
       "logo": "https://i.imgur.com/ZkuZmIo.png",
       "type": "hls",
@@ -971,31 +938,15 @@
       ]
     },
     {
-      "id": "sport_9",
-      "category_id": "sports",
-      "name": "Oman Sports TV (1080p) [Not 24/7]",
-      "logo": "https://i.imgur.com/1omi7p8.png",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
       "id": "sport_10",
       "category_id": "sports",
-      "name": "beIN Sports USA (576p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png",
+      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/fBpLsbC.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -1005,13 +956,13 @@
     {
       "id": "sport_11",
       "category_id": "sports",
-      "name": "beIN SPORTS XTRA en Espanol (1080p)",
-      "logo": "https://i.imgur.com/V562tpO.png",
+      "name": "beIN Sports USA (576p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }

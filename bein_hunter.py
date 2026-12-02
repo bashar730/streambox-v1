@@ -117,44 +117,83 @@ def add_server(bucket, key, title, order, url, tier, quality="", tag="", ms=999,
 def hunt_albaplayer(bucket):
     for site in ALBA_SITES:
         base = site["base"].rstrip("/")
-        stream_hdrs = {"User-Agent": CHROME_UA, "Referer": base + "/", "Origin": base}
         page_hdrs = {"User-Agent": CHROME_UA, "Referer": base + "/"}
         for n in site["range"]:
             candidates = []
+            seen_c = set()
+            iframe_urls = []
             for serv in (1, 2, 3):
                 page_url = f"{base}/{site['path'].format(n=n)}?serv={serv}"
                 try:
                     txt = fetch(page_url, timeout=7, headers=page_hdrs)
                     for u in extract_alba_urls(txt):
-                        if u not in candidates:
-                            candidates.append(u)
+                        if u not in seen_c:
+                            seen_c.add(u)
+                            candidates.append((u, base))
+                    for ifr in re.findall(r'<iframe[^>]+src=["\']([^"\']+)["\']', txt, re.I):
+                        if "albaplayer" in ifr.lower() and ifr.startswith("http"):
+                            clean_ifr = ifr.split("?")[0]
+                            if clean_ifr not in iframe_urls:
+                                iframe_urls.append(clean_ifr)
                     if serv == 1 and "serv=2" not in txt:
                         break
                 except Exception:
                     if serv == 1:
                         break
 
-            for link in candidates:
-                try:
-                    t0 = time.time()
-                    body = fetch(link, timeout=6, max_bytes=300, headers=stream_hdrs)
-                    ms = int((time.time() - t0) * 1000)
-                    if "#EXTM3U" in body:
-                        add_server(
-                            bucket,
-                            f"auto_bein_{n}",
-                            f"beIN Sports {n}",
-                            n,
-                            link,
-                            tier=0,
-                            quality="",
-                            tag=site["name"],
-                            ms=ms,
-                            headers=stream_hdrs,
-                        )
-                        print(f"[ALBA OK] {site['name']} | beIN Sports {n} ({ms}ms) -> {link[:60]}")
-                except Exception:
-                    pass
+            for ifr_url in iframe_urls[:2]:
+                p = urllib.parse.urlparse(ifr_url)
+                ifr_origin = f"{p.scheme}://{p.netloc}"
+                for serv in (1, 2, 3):
+                    try:
+                        itxt = fetch(f"{ifr_url}?serv={serv}", timeout=7, headers={"User-Agent": CHROME_UA, "Referer": base + "/"})
+                        for u in extract_alba_urls(itxt):
+                            if u not in seen_c:
+                                seen_c.add(u)
+                                candidates.append((u, ifr_origin))
+                        if serv == 1 and "serv=2" not in itxt:
+                            break
+                    except Exception:
+                        if serv == 1:
+                            break
+
+            for link, orig in candidates[:4]:
+                stream_hdrs = {"User-Agent": CHROME_UA, "Referer": orig + "/", "Origin": orig}
+                live, multi_q, ms = False, False, 999
+                for try_orig in (orig, base) if orig != base else (orig,):
+                    hdr = {"User-Agent": CHROME_UA, "Referer": try_orig + "/", "Origin": try_orig}
+                    try:
+                        t0 = time.time()
+                        body = fetch(link, timeout=6, max_bytes=2048, headers=hdr)
+                        ms = int((time.time() - t0) * 1000)
+                        if "#EXTM3U" in body:
+                            live = True
+                            multi_q = "#EXT-X-STREAM-INF" in body
+                            stream_hdrs = hdr
+                            break
+                    except Exception:
+                        pass
+
+                if live and multi_q:
+                    tier, tag, status = -1, f"{site['name']} - متعدد الجودات", "MULTI-Q"
+                elif live:
+                    tier, tag, status = 0, site["name"], "LIVE"
+                else:
+                    tier, tag, status = 1, f"{site['name']} (جاهز للمباراة)", "STANDBY"
+
+                add_server(
+                    bucket,
+                    f"auto_bein_{n}",
+                    f"beIN Sports {n}",
+                    n,
+                    link,
+                    tier=tier,
+                    quality="SD" if multi_q else "",
+                    tag=tag,
+                    ms=ms,
+                    headers=stream_hdrs,
+                )
+                print(f"[ALBA {status}] {site['name']} | beIN Sports {n} ({ms}ms) -> {link[:60]}")
 
 def hunt_telegram(bucket):
     creds, seen = [], set()

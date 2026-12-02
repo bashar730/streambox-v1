@@ -268,9 +268,21 @@ def main():
 
     new_channels = [ch for ch in data.get("channels", []) if not str(ch.get("id","")).startswith(("match_", "sport_"))]
 
+    # خريطة القنوات الجاهزة (مثل beIN Sports 1..9) لربطها بالمباريات تلقائياً
+    ch_map = {}
+    for ch in new_channels:
+        m_num = re.search(r"bein\s*sports?\s*(\d+)", ch.get("name", ""), re.I)
+        if m_num and ch.get("servers"):
+            ch_map[f"bein_{m_num.group(1)}"] = ch["servers"]
+
     # قسم مباريات اليوم
     for i, m in enumerate(matches[:40], start=1):
-        servers = match_servers_for_channel(m["channel"], working)
+        ch_hint = m.get("channel") or ""
+        m_bein = re.search(r"(?:bein|بين|بي\s*ان)\s*(?:sports?|سبورتس?)?\s*(\d+)", ch_hint, re.I)
+        if m_bein and f"bein_{m_bein.group(1)}" in ch_map:
+            servers = ch_map[f"bein_{m_bein.group(1)}"]
+        else:
+            servers = match_servers_for_channel(ch_hint, working)
         if not servers:
             continue
         ch_suffix = f" [{m['channel']}]" if m["channel"] else ""
