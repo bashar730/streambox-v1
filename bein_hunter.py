@@ -10,6 +10,8 @@ CTX = ssl._create_unverified_context()
 # أضف هنا أي موقع يستخدم قالب AlbaPlayer لتجميع السيرفرات منه تلقائياً
 ALBA_SITES = [
     {"name": "يلا شوت", "base": "https://new.yallashootstream.com", "path": "albaplayer/sports-{n}/", "range": range(1, 10)},
+    {"name": "مكورة", "base": "https://w9.mkooraa.com", "path": "sport-hd{n}/", "range": range(1, 10)},
+    {"name": "سبورت إف سي", "base": "https://m2.sportfc.net", "path": "albaplayer/be-{n}/", "range": range(1, 10)},
 ]
 
 TG_CHANNELS = ["iptv270", "m3u_free_iptv"]

@@ -1,5 +1,5 @@
 {
-  "version": 47,
+  "version": 48,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -35,26 +35,21 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch1/live/index.m3u8",
+          "name": "سيرفر 1 (سبورت إف سي (جاهز للمباراة))",
+          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/video-720p50.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
+            "Referer": "https://m2.sportfc.net/",
+            "Origin": "https://m2.sportfc.net"
           }
         },
         {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
+          "name": "سيرفر 2 (سبورت إف سي (جاهز للمباراة))",
+          "url": "https://ec.koooracity.press/core2.m3u8",
           "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        },
-        {
-          "name": "سيرفر 3 (مباشر)",
-          "url": "http://s.only4.tv/5588/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://m2.sportfc.net/",
+            "Origin": "https://m2.sportfc.net"
           }
         }
       ]
@@ -63,20 +58,11 @@
       "id": "auto_bein_2",
       "category_id": "sports",
       "name": "beIN Sports 2",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-2.png",
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
+          "name": "سيرفر 1 (مباشر)",
           "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
@@ -88,41 +74,14 @@
       "id": "auto_bein_3",
       "category_id": "sports",
       "name": "beIN Sports 3",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-3-517e8a74a2.png",
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
-          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch3/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
+          "name": "سيرفر 1 (مباشر)",
           "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto_bein_4",
-      "category_id": "sports",
-      "name": "beIN Sports 4",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch4/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
           }
         }
       ]
@@ -146,49 +105,6 @@
       ]
     },
     {
-      "id": "auto_bein_6",
-      "category_id": "sports",
-      "name": "beIN Sports 6",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch6/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://s.only4.tv/5593/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto_bein_7",
-      "category_id": "sports",
-      "name": "beIN Sports 7",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch7/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        }
-      ]
-    },
-    {
       "id": "auto_bein_8",
       "category_id": "sports",
       "name": "beIN Sports 8",
@@ -196,26 +112,8 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (يلا شوت)",
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
           "url": "https://cqwibbb.yallashootstream.biz/hls/ch8/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto_bein_9",
-      "category_id": "sports",
-      "name": "beIN Sports 9",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت - متعدد الجودات | SD)",
-          "url": "https://fastly.live.brightcove.com/6403055025112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjY0MDMwNTUwMjUxMTIifQ.Csg7lrJRiTyrEmve4yHdrm4fs715JRMK6TTz7YvCg1c/playlist-hls.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
