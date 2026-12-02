@@ -152,10 +152,12 @@ def collect_candidates():
                 line = line.strip()
                 if not line or line.startswith("#") or "|" not in line:
                     continue
-                name, url = [x.strip() for x in line.split("|", 1)]
+                parts = [x.strip() for x in line.split("|")]
+                name, url = parts[0], parts[1]
+                stype = parts[2].lower() if len(parts) > 2 and parts[2].lower() in ("hls", "web") else "hls"
                 if url not in seen_urls:
                     seen_urls.add(url)
-                    candidates.append({"name": name, "logo": "", "url": url, "tag": "extra"})
+                    candidates.append({"name": name, "logo": "", "url": url, "tag": "extra", "stype": stype})
 
     # 2) فحص قنوات سيرفر akhbarnewscdn المفتوحة (live1 إلى live10)
     for i in range(1, 11):
@@ -181,6 +183,8 @@ def collect_candidates():
 
 def validate_stream(item, today_utc_str):
     url = item["url"]
+    if item.get("stype") == "web":
+        return item
     try:
         st, ctype, lm, body = http_get(url, timeout=6, max_bytes=4096)
         if st != 200:
@@ -213,7 +217,7 @@ def match_servers_for_channel(ch_hint, working_streams):
         matched = [s for s in working_streams if any(w in s["name"].lower() for w in ["ssc", "ksa", "السعودية"])]
     elif any(k in hint for k in ["أون تايم", "اون تايم", "on time"]):
         matched = [s for s in working_streams if any(w in s["name"].lower() for w in ["on time", "ontime", "تايم"])]
-    elif "bein" in hint or "بين" in hint:
+    elif any(k in hint for k in ["bein", "بين", "بي ان", "بى ان"]):
         matched = [s for s in working_streams if "bein" in s["name"].lower()] + live_mirrors
 
     if not matched:
@@ -224,6 +228,7 @@ def match_servers_for_channel(ch_hint, working_streams):
         servers.append({
             "name": f"سيرفر {idx} ({s['name'][:22]})",
             "url": s["url"],
+            "type": s.get("stype", "hls"),
             "headers": {"User-Agent": UA}
         })
     return servers
@@ -264,7 +269,7 @@ def main():
     new_channels = [ch for ch in data.get("channels", []) if not str(ch.get("id","")).startswith(("match_", "sport_"))]
 
     # قسم مباريات اليوم
-    for i, m in enumerate(matches[:12], start=1):
+    for i, m in enumerate(matches[:40], start=1):
         servers = match_servers_for_channel(m["channel"], working)
         if not servers:
             continue
