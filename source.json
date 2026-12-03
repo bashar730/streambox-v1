@@ -1,5 +1,5 @@
 {
-  "version": 49,
+  "version": 51,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -31,7 +31,363 @@
       "id": "auto_bein_1",
       "category_id": "sports",
       "name": "beIN Sports 1",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-1.png",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (سبورت إف سي)",
+          "url": "https://ec.koooracity.press/homz1.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://m2.sportfc.net/",
+            "Origin": "https://m2.sportfc.net"
+          }
+        },
+        {
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 3 (مباشر)",
+          "url": "http://s.only4.tv/5588/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_2",
+      "category_id": "sports",
+      "name": "beIN Sports 2",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        },
+        {
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_3",
+      "category_id": "sports",
+      "name": "beIN Sports 3",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch3/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        },
+        {
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_4",
+      "category_id": "sports",
+      "name": "beIN Sports 4",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch4/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_5",
+      "category_id": "sports",
+      "name": "beIN Sports 5",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://cqwiubbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_6",
+      "category_id": "sports",
+      "name": "beIN Sports 6",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch6/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        },
+        {
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://s.only4.tv/5593/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_7",
+      "category_id": "sports",
+      "name": "beIN Sports 7",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch7/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_8",
+      "category_id": "sports",
+      "name": "beIN Sports 8",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch8/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_bein_9",
+      "category_id": "sports",
+      "name": "beIN Sports 9",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت - متعدد الجودات | SD)",
+          "url": "https://fastly.live.brightcove.com/6403055025112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjY0MDMwNTUwMjUxMTIifQ.Csg7lrJRiTyrEmve4yHdrm4fs715JRMK6TTz7YvCg1c/playlist-hls.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        },
+        {
+          "name": "سيرفر 2 (يلا شوت - متعدد الجودات | SD)",
+          "url": "https://fastly.live.brightcove.com/6386122937112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjYzODYxMjI5MzcxMTIifQ.HPPHHVyUxLnEyCqaO6AP7j1iCOBrMGE-zTe-7mV1-24/playlist-hls.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261203_1",
+      "category_id": "matches_today",
+      "name": "إيطاليا × بلجيكا | 04:00 م [الكأس 3]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261203_2",
+      "category_id": "matches_today",
+      "name": "كرواتيا × الأرجنتين | 05:00 م [الكأس 7]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261203_3",
+      "category_id": "matches_today",
+      "name": "البرازيل × المغرب | 06:00 م [الكأس 1]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261203_4",
+      "category_id": "matches_today",
+      "name": "إسبانيا × أيرلندا | 07:00 م [الكأس 3]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261203_5",
+      "category_id": "matches_today",
+      "name": "بترول أسيوط × المقاولون العرب | 06:00 م [ON Sport MAX]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261203_6",
+      "category_id": "matches_today",
+      "name": "طلائع الجيش × الاتحاد السكندري | 09:00 م [ON Sport]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261203_7",
+      "category_id": "matches_today",
+      "name": "توتنهام هوتسبر × فولهام | 11:00 م [beIN SPORTS 1]",
+      "logo": "",
       "type": "hls",
       "servers": [
         {
@@ -96,183 +452,9 @@
       ]
     },
     {
-      "id": "auto_bein_2",
-      "category_id": "sports",
-      "name": "beIN Sports 2",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-2.png",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto_bein_3",
-      "category_id": "sports",
-      "name": "beIN Sports 3",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-3-517e8a74a2.png",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
-          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch3/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto_bein_4",
-      "category_id": "sports",
-      "name": "beIN Sports 4",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch4/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto_bein_5",
-      "category_id": "sports",
-      "name": "beIN Sports 5",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwiubbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto_bein_6",
-      "category_id": "sports",
-      "name": "beIN Sports 6",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-6.png",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch6/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://s.only4.tv/5593/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto_bein_7",
-      "category_id": "sports",
-      "name": "beIN Sports 7",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch7/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto_bein_8",
-      "category_id": "sports",
-      "name": "beIN Sports 8",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch8/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto_bein_9",
-      "category_id": "sports",
-      "name": "beIN Sports 9",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت - متعدد الجودات | SD)",
-          "url": "https://fastly.live.brightcove.com/6403055025112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjY0MDMwNTUwMjUxMTIifQ.Csg7lrJRiTyrEmve4yHdrm4fs715JRMK6TTz7YvCg1c/playlist-hls.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (يلا شوت - متعدد الجودات | SD)",
-          "url": "https://fastly.live.brightcove.com/6386122937112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjYzODYxMjI5MzcxMTIifQ.HPPHHVyUxLnEyCqaO6AP7j1iCOBrMGE-zTe-7mV1-24/playlist-hls.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261202_1",
+      "id": "match_20261203_8",
       "category_id": "matches_today",
-      "name": "الجونة × نادي الشرقية إنبي | 06:00 م [ON Sport PLUS]",
+      "name": "المنصورة × السكة الحديد | 03:30 م [ON Sport PLUS]",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -291,21 +473,13 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
-        },
-        {
-          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
-          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
         }
       ]
     },
     {
-      "id": "match_20261202_2",
+      "id": "match_20261203_9",
       "category_id": "matches_today",
-      "name": "سيراميكا كليوباترا × غزل المحلة | 06:00 م [ON Sport MAX]",
+      "name": "فاركو × الإسماعيلي | 03:30 م [ON Sport]",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -324,21 +498,13 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
-        },
-        {
-          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
-          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
         }
       ]
     },
     {
-      "id": "match_20261202_3",
+      "id": "match_20261203_10",
       "category_id": "matches_today",
-      "name": "زد × وادي دجلة | 09:00 م [ON Sport]",
+      "name": "تيم اف سي × النصر | 03:30 م",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -357,21 +523,13 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
-        },
-        {
-          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
-          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
         }
       ]
     },
     {
-      "id": "match_20261202_4",
+      "id": "match_20261203_11",
       "category_id": "matches_today",
-      "name": "م. السويس بتروجت × أبو قير للاسمدة | 09:00 م [ON Sport MAX]",
+      "name": "كهرباء الإسماعيلية × حرس الحدود | 03:30 م",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -390,293 +548,13 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
-        },
-        {
-          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
-          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
         }
       ]
     },
     {
-      "id": "match_20261202_5",
+      "id": "match_20261203_12",
       "category_id": "matches_today",
-      "name": "هال سيتي × نوتينجهام فورست | 10:30 م [beIN SPORTS 9]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت - متعدد الجودات | SD)",
-          "url": "https://fastly.live.brightcove.com/6386122937112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjYzODYxMjI5MzcxMTIifQ.HPPHHVyUxLnEyCqaO6AP7j1iCOBrMGE-zTe-7mV1-24/playlist-hls.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261202_6",
-      "category_id": "matches_today",
-      "name": "ليفربول × سندرلاند | 10:30 م [beIN SPORTS 4]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch4/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261202_7",
-      "category_id": "matches_today",
-      "name": "مانشستر سيتي × ليدز يونايتد | 10:30 م [beIN SPORTS 6]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch6/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://s.only4.tv/5593/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261202_8",
-      "category_id": "matches_today",
-      "name": "تشيلسي × كريستال بالاس | 10:30 م [beIN SPORTS 5]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwiubbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261202_9",
-      "category_id": "matches_today",
-      "name": "أستون فيلا × إيفرتون | 11:15 م [beIN SPORTS 8]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch8/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261202_10",
-      "category_id": "matches_today",
-      "name": "برينتفورد × أرسنال | 11:15 م [beIN SPORTS 3]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
-          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch3/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261202_11",
-      "category_id": "matches_today",
-      "name": "بورنموث × برايتون | 11:15 م [beIN SPORTS 7]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch7/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261202_12",
-      "category_id": "matches_today",
-      "name": "نيوكاسل × مانشستر يونايتد | 11:15 م [beIN SPORTS 2]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261202_13",
-      "category_id": "matches_today",
-      "name": "ريال سوسيداد × ريال مدريد | 09:00 م [beIN SPORTS 1]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch1/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        },
-        {
-          "name": "سيرفر 3 (مباشر)",
-          "url": "http://s.only4.tv/5588/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261202_14",
-      "category_id": "matches_today",
-      "name": "برشلونة × اتلتيكو مدريد | 11:30 م [beIN SPORTS 1]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch1/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        },
-        {
-          "name": "سيرفر 3 (مباشر)",
-          "url": "http://s.only4.tv/5588/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261202_15",
-      "category_id": "matches_today",
-      "name": "تشونبك هيونداي × جامبا أوساكا | 01:00 م [beIN SPORTS 5]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwiubbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261202_16",
-      "category_id": "matches_today",
-      "name": "تاي بورت × كاشيما انتلرز | 03:15 م [beIN SPORTS 6]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch6/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://s.only4.tv/5593/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261202_17",
-      "category_id": "matches_today",
-      "name": "كومو × كريمونيسي | 11:00 م [‎MBC Action]",
+      "name": "يوفنتوس × ساسولو | 11:00 م [‎MBC Action]",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -695,21 +573,13 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
-        },
-        {
-          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
-          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
         }
       ]
     },
     {
-      "id": "match_20261202_18",
+      "id": "match_20261203_13",
       "category_id": "matches_today",
-      "name": "كايزرسلاوترن × فرايبورج | 08:00 م",
+      "name": "الشباب × الاتفـــــاق | 05:40 م [ثمانية 3]",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -728,21 +598,13 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
-        },
-        {
-          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
-          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
         }
       ]
     },
     {
-      "id": "match_20261202_19",
+      "id": "match_20261203_14",
       "category_id": "matches_today",
-      "name": "باير ليفركوزن × لايبزيج | 08:00 م",
+      "name": "التعاون × أبها | 05:45 م [ثمانية 2]",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -761,21 +623,13 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
-        },
-        {
-          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
-          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
         }
       ]
     },
     {
-      "id": "match_20261202_20",
+      "id": "match_20261203_15",
       "category_id": "matches_today",
-      "name": "بوخوم × أوجسبورج | 10:45 م",
+      "name": "الهلال × الدرعية | 08:30 م [ثمانية 1]",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -794,21 +648,13 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
-        },
-        {
-          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
-          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
-          "type": "hls",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
         }
       ]
     },
     {
-      "id": "match_20261202_21",
+      "id": "match_20261203_16",
       "category_id": "matches_today",
-      "name": "آ. فرانكفورت × بروسيا دورتموند | 10:45 م",
+      "name": "الوحـــدة × الوصل | 03:45 م [أبوظبي الرياضية - HD1]",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -827,11 +673,78 @@
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
+        }
+      ]
+    },
+    {
+      "id": "match_20261203_17",
+      "category_id": "matches_today",
+      "name": "الجــزيرة × العين | 06:25 م [أبوظبي الرياضية - HD1]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
         },
         {
-          "name": "سيرفر 3 (بث مباشر 3 (720p50))",
-          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
-          "type": "hls",
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261203_18",
+      "category_id": "matches_today",
+      "name": "الشمال × العربي | 04:00 م",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261203_19",
+      "category_id": "matches_today",
+      "name": "الأهلي القطري × السد القطري | 06:30 م",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -889,38 +802,6 @@
     {
       "id": "sport_4",
       "category_id": "sports",
-      "name": "بث مباشر 3 (720p50)",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "sport_5",
-      "category_id": "sports",
-      "name": "beIN Sports 1 France (720p)",
-      "logo": "https://i.imgur.com/Vtk2cGI.png",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر مباشر (مفتوح)",
-          "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "sport_6",
-      "category_id": "sports",
       "name": "beIN SPORTS XTRA en Espanol (1080p)",
       "logo": "https://i.imgur.com/V562tpO.png",
       "type": "hls",
@@ -935,7 +816,7 @@
       ]
     },
     {
-      "id": "sport_7",
+      "id": "sport_5",
       "category_id": "sports",
       "name": "beIN SPORTS XTRA (1080p)",
       "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
@@ -951,7 +832,7 @@
       ]
     },
     {
-      "id": "sport_8",
+      "id": "sport_6",
       "category_id": "sports",
       "name": "Al Iraqia Sport (720p)",
       "logo": "https://i.imgur.com/DrrlxTO.png",
@@ -967,7 +848,7 @@
       ]
     },
     {
-      "id": "sport_9",
+      "id": "sport_7",
       "category_id": "sports",
       "name": "Bahrain Sports 2 (720p) [Not 24/7]",
       "logo": "https://i.imgur.com/ZkuZmIo.png",
@@ -983,7 +864,7 @@
       ]
     },
     {
-      "id": "sport_10",
+      "id": "sport_8",
       "category_id": "sports",
       "name": "Bahrain Sports 1 (720p) [Not 24/7]",
       "logo": "https://i.imgur.com/fBpLsbC.png",
@@ -999,7 +880,7 @@
       ]
     },
     {
-      "id": "sport_11",
+      "id": "sport_9",
       "category_id": "sports",
       "name": "beIN Sports USA (576p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png",
