@@ -1,5 +1,5 @@
 {
-  "version": 68,
+  "version": 69,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -27,6 +27,24 @@
     }
   ],
   "channels": [
+    {
+      "id": "auto_bein_1",
+      "category_id": "sports",
+      "name": "beIN Sports 1",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-1.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (مكورة)",
+          "url": "https://ameditv.ai.studio/api/proxy?url=https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://9.tvkoraa.com/",
+            "Origin": "https://9.tvkoraa.com"
+          }
+        }
+      ]
+    },
     {
       "id": "auto_bein_2",
       "category_id": "sports",
@@ -190,22 +208,6 @@
         {
           "name": "سيرفر 1 (رسمي 24/7 - متعدد الجودات)",
           "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto_free_omansports",
-      "category_id": "sports",
-      "name": "عُمان الرياضية",
-      "logo": "https://i.imgur.com/1omi7p8.png",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (رسمي 24/7 - متعدد الجودات)",
-          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
