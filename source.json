@@ -1,5 +1,5 @@
 {
-  "version": 98,
+  "version": 99,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد  الجديدة وما هوجديد",
@@ -28,18 +28,12 @@
   ],
   "channels": [
     {
-      "id": "ch_1796423423368",
-      "category_id": "sports",
-      "name": "بين اسبورت",
-      "logo": "https://web.dramalive.cc/",
+      "id": "ch_1796423994510",
+      "category_id": "matches_today",
+      "name": "قتنا",
+      "logo": "https://max6.maxdatapc.shop/pages/bqlmrylescyr/index.html",
       "type": "web",
-      "servers": [
-        {
-          "name": "سيرفر 1",
-          "url": "1",
-          "headers": {}
-        }
-      ]
+      "servers": []
     },
     {
       "id": "auto_bein_1",
