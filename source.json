@@ -1,5 +1,5 @@
 {
-  "version": 51,
+  "version": 53,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -31,27 +31,18 @@
       "id": "auto_bein_1",
       "category_id": "sports",
       "name": "beIN Sports 1",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-1.png",
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (سبورت إف سي)",
-          "url": "https://ec.koooracity.press/homz1.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://m2.sportfc.net/",
-            "Origin": "https://m2.sportfc.net"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
+          "name": "سيرفر 1 (مباشر)",
           "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
         },
         {
-          "name": "سيرفر 3 (مباشر)",
+          "name": "سيرفر 2 (مباشر)",
           "url": "http://s.only4.tv/5588/index.m3u8",
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
@@ -63,11 +54,11 @@
       "id": "auto_bein_2",
       "category_id": "sports",
       "name": "beIN Sports 2",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-2.png",
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "name": "سيرفر 1 (يلا شوت)",
           "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
@@ -88,7 +79,7 @@
       "id": "auto_bein_3",
       "category_id": "sports",
       "name": "beIN Sports 3",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-3-517e8a74a2.png",
       "type": "hls",
       "servers": [
         {
@@ -149,7 +140,7 @@
       "id": "auto_bein_6",
       "category_id": "sports",
       "name": "beIN Sports 6",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-6.png",
       "type": "hls",
       "servers": [
         {
@@ -234,174 +225,15 @@
       ]
     },
     {
-      "id": "match_20261203_1",
+      "id": "match_20261204_1",
       "category_id": "matches_today",
-      "name": "إيطاليا × بلجيكا | 04:00 م [الكأس 3]",
+      "name": "مولودية الجزائر × الزمالك | 10:00 م [beIN SPORTS 2]",
       "logo": "",
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261203_2",
-      "category_id": "matches_today",
-      "name": "كرواتيا × الأرجنتين | 05:00 م [الكأس 7]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261203_3",
-      "category_id": "matches_today",
-      "name": "البرازيل × المغرب | 06:00 م [الكأس 1]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261203_4",
-      "category_id": "matches_today",
-      "name": "إسبانيا × أيرلندا | 07:00 م [الكأس 3]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261203_5",
-      "category_id": "matches_today",
-      "name": "بترول أسيوط × المقاولون العرب | 06:00 م [ON Sport MAX]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261203_6",
-      "category_id": "matches_today",
-      "name": "طلائع الجيش × الاتحاد السكندري | 09:00 م [ON Sport]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        },
-        {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
-          "type": "web",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "match_20261203_7",
-      "category_id": "matches_today",
-      "name": "توتنهام هوتسبر × فولهام | 11:00 م [beIN SPORTS 1]",
-      "logo": "",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (مكورة - متعدد الجودات | SD)",
-          "url": "https://y.kkkooora1.com/cdn/live3/master.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://9.tvkoraa.com/",
-            "Origin": "https://9.tvkoraa.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (يلا شوت - متعدد الجودات | SD)",
-          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -409,17 +241,174 @@
           }
         },
         {
-          "name": "سيرفر 3 (مكورة)",
-          "url": "https://ec.koooracity.press/core2.m3u8",
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261204_2",
+      "category_id": "matches_today",
+      "name": "ديربان سيتي × عزام يونايتد | 07:00 م [beIN SPORTS 2]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://9.tvkoraa.com/",
-            "Origin": "https://9.tvkoraa.com"
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
           }
         },
         {
-          "name": "سيرفر 4 (سبورت إف سي)",
-          "url": "https://ylp.akhbarnewscdn.store/cdn/live3/video-720p50.m3u8",
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261204_3",
+      "category_id": "matches_today",
+      "name": "مالي × فنزويلا | 04:00 م [الكأس 1]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261204_4",
+      "category_id": "matches_today",
+      "name": "اليونان × السنغال | 05:00 م [الكأس 7]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261204_5",
+      "category_id": "matches_today",
+      "name": "صربيا × فرنسا | 06:00 م [الكأس 3]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261204_6",
+      "category_id": "matches_today",
+      "name": "اليابان × كولومبيا | 07:00 م [الكأس 1]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261204_7",
+      "category_id": "matches_today",
+      "name": "ألافيس × اسبانيول | 11:00 م [beIN SPORTS 3]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch3/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        },
+        {
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261204_8",
+      "category_id": "matches_today",
+      "name": "جالاتا سراي × ريزه سبور | 08:00 م [beIN SPORTS 1]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (سبورت إف سي)",
+          "url": "https://ec.koooracity.press/homz1.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://m2.sportfc.net/",
@@ -427,23 +416,14 @@
           }
         },
         {
-          "name": "سيرفر 5 (يلا شوت)",
-          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch1/live/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 6 (مباشر)",
+          "name": "سيرفر 2 (مباشر)",
           "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
         },
         {
-          "name": "سيرفر 7 (مباشر)",
+          "name": "سيرفر 3 (مباشر)",
           "url": "http://s.only4.tv/5588/index.m3u8",
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
@@ -452,9 +432,41 @@
       ]
     },
     {
-      "id": "match_20261203_8",
+      "id": "match_20261204_9",
       "category_id": "matches_today",
-      "name": "المنصورة × السكة الحديد | 03:30 م [ON Sport PLUS]",
+      "name": "تولوز × باريس سان جيرمان | 10:45 م [beIN SPORTS 1]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (سبورت إف سي)",
+          "url": "https://ec.koooracity.press/homz1.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://m2.sportfc.net/",
+            "Origin": "https://m2.sportfc.net"
+          }
+        },
+        {
+          "name": "سيرفر 2 (مباشر)",
+          "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        },
+        {
+          "name": "سيرفر 3 (مباشر)",
+          "url": "http://s.only4.tv/5588/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261204_10",
+      "category_id": "matches_today",
+      "name": "بولونيا × روما | 10:45 م",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -477,9 +489,9 @@
       ]
     },
     {
-      "id": "match_20261203_9",
+      "id": "match_20261204_11",
       "category_id": "matches_today",
-      "name": "فاركو × الإسماعيلي | 03:30 م [ON Sport]",
+      "name": "بايرن ميونيخ × بادربورن | 10:30 م",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -502,9 +514,9 @@
       ]
     },
     {
-      "id": "match_20261203_10",
+      "id": "match_20261204_12",
       "category_id": "matches_today",
-      "name": "تيم اف سي × النصر | 03:30 م",
+      "name": "مسار × نادى دلتا يونايتد | 03:30 م",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -527,9 +539,9 @@
       ]
     },
     {
-      "id": "match_20261203_11",
+      "id": "match_20261204_13",
       "category_id": "matches_today",
-      "name": "كهرباء الإسماعيلية × حرس الحدود | 03:30 م",
+      "name": "بروكسي × لافيينا أف سي | 03:30 م",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -552,9 +564,9 @@
       ]
     },
     {
-      "id": "match_20261203_12",
+      "id": "match_20261204_14",
       "category_id": "matches_today",
-      "name": "يوفنتوس × ساسولو | 11:00 م [‎MBC Action]",
+      "name": "الداخلية × طنطا‏ | 03:30 م",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -577,9 +589,9 @@
       ]
     },
     {
-      "id": "match_20261203_13",
+      "id": "match_20261204_15",
       "category_id": "matches_today",
-      "name": "الشباب × الاتفـــــاق | 05:40 م [ثمانية 3]",
+      "name": "بلدية المحلة × ديروط | 03:30 م",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -602,9 +614,9 @@
       ]
     },
     {
-      "id": "match_20261203_14",
+      "id": "match_20261204_16",
       "category_id": "matches_today",
-      "name": "التعاون × أبها | 05:45 م [ثمانية 2]",
+      "name": "الترسانة × الانتاج الحربي | 03:30 م [ON Sport]",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -627,9 +639,9 @@
       ]
     },
     {
-      "id": "match_20261203_15",
+      "id": "match_20261204_17",
       "category_id": "matches_today",
-      "name": "الهلال × الدرعية | 08:30 م [ثمانية 1]",
+      "name": "مالية كفر الزيات × المصرية للاتصالات | 03:30 م [ON Sport MAX]",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -652,9 +664,9 @@
       ]
     },
     {
-      "id": "match_20261203_16",
+      "id": "match_20261204_18",
       "category_id": "matches_today",
-      "name": "الوحـــدة × الوصل | 03:45 م [أبوظبي الرياضية - HD1]",
+      "name": "سبورتنج لشبونة × ماريتيمو | 11:15 م",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -677,9 +689,9 @@
       ]
     },
     {
-      "id": "match_20261203_17",
+      "id": "match_20261204_19",
       "category_id": "matches_today",
-      "name": "الجــزيرة × العين | 06:25 م [أبوظبي الرياضية - HD1]",
+      "name": "نادي نيوم × الخلود | 03:40 م",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -702,9 +714,9 @@
       ]
     },
     {
-      "id": "match_20261203_18",
+      "id": "match_20261204_20",
       "category_id": "matches_today",
-      "name": "الشمال × العربي | 04:00 م",
+      "name": "الخليج × الاتحاد | 03:55 م",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -727,9 +739,134 @@
       ]
     },
     {
-      "id": "match_20261203_19",
+      "id": "match_20261204_21",
       "category_id": "matches_today",
-      "name": "الأهلي القطري × السد القطري | 06:30 م",
+      "name": "أهلي جدة × الفيصلي | 06:15 م",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261204_22",
+      "category_id": "matches_today",
+      "name": "النصر × القادسية | 08:30 م",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261204_23",
+      "category_id": "matches_today",
+      "name": "عجمان × يونايتد اف سي | 03:45 م [أبوظبي الرياضية - HD1]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261204_24",
+      "category_id": "matches_today",
+      "name": "النصر الإماراتي × شباب الأهلي | 06:25 م [أبوظبي الرياضية - HD 2]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261204_25",
+      "category_id": "matches_today",
+      "name": "الشحانية × الغرافة | 04:00 م [الكأس 5]",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (beIN Sports)",
+          "url": "https://alkorra.com/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "name": "سيرفر 2 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "type": "web",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match_20261204_26",
+      "category_id": "matches_today",
+      "name": "السيلية × الدحيل | 06:30 م [الكأس 6]",
       "logo": "",
       "type": "hls",
       "servers": [
@@ -889,6 +1026,38 @@
         {
           "name": "سيرفر مباشر (مفتوح)",
           "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sport_10",
+      "category_id": "sports",
+      "name": "Oman Sports TV (1080p) [Not 24/7]",
+      "logo": "https://i.imgur.com/1omi7p8.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر مباشر (مفتوح)",
+          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sport_11",
+      "category_id": "sports",
+      "name": "beIN Sports 1 Turk (1080p)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر مباشر (مفتوح)",
+          "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
