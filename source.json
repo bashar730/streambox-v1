@@ -1,5 +1,5 @@
 {
-  "version": 53,
+  "version": 54,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد الجديدة",
@@ -28,29 +28,6 @@
   ],
   "channels": [
     {
-      "id": "auto_bein_1",
-      "category_id": "sports",
-      "name": "beIN Sports 1",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-1.png",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (مباشر)",
-          "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://s.only4.tv/5588/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        }
-      ]
-    },
-    {
       "id": "auto_bein_2",
       "category_id": "sports",
       "name": "beIN Sports 2",
@@ -65,13 +42,6 @@
             "Referer": "https://new.yallashootstream.com/",
             "Origin": "https://new.yallashootstream.com"
           }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
         }
       ]
     },
@@ -79,7 +49,7 @@
       "id": "auto_bein_3",
       "category_id": "sports",
       "name": "beIN Sports 3",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-3-517e8a74a2.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-3.png",
       "type": "hls",
       "servers": [
         {
@@ -90,13 +60,6 @@
             "Referer": "https://new.yallashootstream.com/",
             "Origin": "https://new.yallashootstream.com"
           }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
         }
       ]
     },
@@ -104,11 +67,11 @@
       "id": "auto_bein_4",
       "category_id": "sports",
       "name": "beIN Sports 4",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-2.png",
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "name": "سيرفر 1 (يلا شوت)",
           "url": "https://cqwibbb.yallashootstream.biz/hls/ch4/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
@@ -122,11 +85,11 @@
       "id": "auto_bein_5",
       "category_id": "sports",
       "name": "beIN Sports 5",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-2.png",
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "name": "سيرفر 1 (يلا شوت)",
           "url": "https://cqwiubbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
@@ -144,19 +107,12 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "name": "سيرفر 1 (يلا شوت)",
           "url": "https://cqwibbb.yallashootstream.biz/hls/ch6/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
             "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (مباشر)",
-          "url": "http://s.only4.tv/5593/index.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
         }
       ]
@@ -165,7 +121,7 @@
       "id": "auto_bein_7",
       "category_id": "sports",
       "name": "beIN Sports 7",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-7.png",
       "type": "hls",
       "servers": [
         {
@@ -183,7 +139,7 @@
       "id": "auto_bein_8",
       "category_id": "sports",
       "name": "beIN Sports 8",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-2.png",
       "type": "hls",
       "servers": [
         {
@@ -201,7 +157,7 @@
       "id": "auto_bein_9",
       "category_id": "sports",
       "name": "beIN Sports 9",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-2.png",
       "type": "hls",
       "servers": [
         {
@@ -220,6 +176,86 @@
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
             "Origin": "https://new.yallashootstream.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_free_ktvsport",
+      "category_id": "sports",
+      "name": "الكويت الرياضية",
+      "logo": "https://i.imgur.com/R1hGX1d.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (رسمي 24/7 - متعدد الجودات)",
+          "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_free_omansports",
+      "category_id": "sports",
+      "name": "عُمان الرياضية",
+      "logo": "https://i.imgur.com/1omi7p8.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (رسمي 24/7 - متعدد الجودات)",
+          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_free_arryadia",
+      "category_id": "sports",
+      "name": "الرياضية المغربية",
+      "logo": "https://i.imgur.com/XjzK3gZ.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (رسمي 24/7 - متعدد الجودات)",
+          "url": "http://149.100.11.252:8000/play/a065/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_free_alhadath",
+      "category_id": "news",
+      "name": "الحدث",
+      "logo": "https://i.imgur.com/De4SEWE.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (رسمي 24/7 - متعدد الجودات)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_free_skynewsar",
+      "category_id": "news",
+      "name": "سكاي نيوز عربية",
+      "logo": "https://i.imgur.com/SvjU4h6.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (رسمي 24/7 - متعدد الجودات)",
+          "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
         }
       ]
