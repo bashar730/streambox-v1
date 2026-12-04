@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة إدارة شووف - Shoof</title>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --line:#334155; --txt:#f8fafc; --muted:#94a3b8; --pri:#38bdf8; --ok:#10b981; --err:#ef4444; --warn:#f59e0b; }
+    * { box-sizing:border-box; font-family:system-ui,-apple-system,sans-serif; }
+    body { margin:0; background:var(--bg); color:var(--txt); padding:14px; max-width:780px; margin-inline:auto; }
+    h1,h2,h3 { margin:0 0 10px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:14px; }
+    .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+    .between { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+    input,select,textarea { width:100%; background:#0b1220; color:var(--txt); border:1px solid var(--line); border-radius:10px; padding:10px; font-size:14px; margin-top:4px; margin-bottom:10px; }
+    textarea { min-height:86px; font-family:monospace; direction:ltr; text-align:left; }
+    label { font-size:13px; color:var(--muted); display:block; }
+    button { border:0; border-radius:10px; padding:10px 14px; font-weight:700; font-size:13px; cursor:pointer; color:#0f172a; background:var(--pri); }
+    button.ok { background:var(--ok); color:#fff; }
+    button.err { background:var(--err); color:#fff; }
+    button.sec { background:#334155; color:#fff; }
+    button.sm { padding:6px 10px; font-size:12px; }
+    .tabs { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:14px; }
+    .tabs button { background:var(--card); color:var(--muted); border:1px solid var(--line); }
+    .tabs button.active { background:var(--pri); color:#0f172a; border-color:var(--pri); }
+    .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:12px; }
+    .stat { background:#0b1220; border:1px solid var(--line); border-radius:12px; padding:10px; text-align:center; }
+    .stat b { display:block; font-size:20px; color:var(--pri); }
+    .stat span { font-size:11px; color:var(--muted); }
+    .item { background:#0b1220; border:1px solid var(--line); border-radius:12px; padding:10px; margin-bottom:8px; }
+    .badge { display:inline-block; font-size:11px; padding:2px 8px; border-radius:99px; background:#1e293b; color:var(--pri); margin-inline-start:6px; }
+    .chk { display:flex; align-items:center; gap:8px; margin-bottom:10px; cursor:pointer; color:var(--txt); }
+    .chk input { width:auto; margin:0; transform:scale(1.2); }
+    .hidden { display:none !important; }
+    #toast { position:fixed; bottom:16px; left:16px; right:16px; max-width:500px; margin:auto; padding:12px 14px; border-radius:12px; font-weight:700; text-align:center; display:none; z-index:99; box-shadow:0 10px 30px #0008; }
+    .muted { color:var(--muted); font-size:12px; }
+  </style>
+</head>
+<body>
+  <div id="toast"></div>
+
+  <!-- شاشة الدخول -->
+  <div id="loginBox" class="card">
+    <h2 style="color:var(--pri)">🎬 لوحة إدارة شووف - Shoof</h2>
+    <p class="muted">أدخل مفتاح GitHub (Fine-grained Token بصلاحيتي Contents و Actions على streambox-v1). يُحفظ على جهازك فقط.</p>
+    <label>مفتاح GitHub Token</label>
+    <input id="tokenInput" type="password" placeholder="github_pat_..." dir="ltr" />
+    <button style="width:100%" onclick="saveTokenAndLogin()">دخول وتحميل البيانات</button>
+  </div>
+
+  <!-- اللوحة الرئيسية -->
+  <div id="appBox" class="hidden">
+    <div class="between" style="margin-bottom:12px">
+      <h2 style="color:var(--pri);margin:0">🎬 إدارة شووف</h2>
+      <div class="row">
+        <button class="sm sec" onclick="loadAll()">تحديث البيانات</button>
+        <button class="sm err" onclick="logout()">خروج</button>
+      </div>
+    </div>
+
+    <!-- بطاقة الحالة -->
+    <div class="card">
+      <div class="stats">
+        <div class="stat"><b id="stVersion">-</b><span>رقم الإصدار</span></div>
+        <div class="stat"><b id="stChannels">-</b><span>عدد القنوات</span></div>
+        <div class="stat"><b id="stCron">-</b><span>آخر تحديث آلي</span></div>
+      </div>
+      <button class="ok" style="width:100%" onclick="triggerUpdate()">🔄 تشغيل فحص وتحديث القنوات الآن (auto_update)</button>
+    </div>
+
+    <!-- التبويبات -->
+    <div class="tabs">
+      <button id="tSettings" class="active" onclick="showTab('settings')">⚙️ الإعدادات</button>
+      <button id="tChannels" onclick="showTab('channels')">📺 القنوات</button>
+      <button id="tCodes" onclick="showTab('codes')">🔑 الأكواد القصيرة</button>
+    </div>
+
+    <!-- تبويب الإعدادات -->
+    <div id="tabSettings" class="card">
+      <h3>📢 شريط الإشعار العلوي</h3>
+      <label class="chk"><input type="checkbox" id="noticeEnabled" /> تفعيل الشريط داخل التطبيق</label>
+      <label>نص الإشعار</label>
+      <input id="noticeText" type="text" />
+      <label>الرابط عند الضغط (تيليجرام مثلاً)</label>
+      <input id="noticeUrl" type="url" dir="ltr" />
+
+      <hr style="border:0;border-top:1px solid var(--line);margin:14px 0" />
+
+      <h3>💰 إعدادات الإعلانات</h3>
+      <label class="chk"><input type="checkbox" id="adsEnabled" /> تفعيل الإعلانات</label>
+      <label class="chk"><input type="checkbox" id="bannerEnabled" /> تفعيل البنر السفلي</label>
+      <label>الشبكة النشطة</label>
+      <select id="adsNetwork">
+        <option value="test_mode">وضع التجربة (test_mode)</option>
+        <option value="startio">Start.io (إنتاج فعلي)</option>
+      </select>
+      <label>معرّف Start.io App ID</label>
+      <input id="startioId" type="text" dir="ltr" placeholder="مثال: 204567890" />
+      <label>المدة بين الإعلانات البينية (بالدقائق)</label>
+      <input id="adsInterval" type="number" min="5" max="1440" />
+
+      <button class="ok" style="width:100%" onclick="saveSettings()">💾 حفظ الإعدادات في التطبيق</button>
+    </div>
+
+    <!-- تبويب القنوات -->
+    <div id="tabChannels" class="hidden">
+      <div class="card">
+        <div class="between" style="margin-bottom:8px">
+          <h3 style="margin:0">إدارة القنوات</h3>
+          <button class="sm ok" onclick="openChForm(-1)">+ قناة جديدة</button>
+        </div>
+        <input id="chSearch" type="text" placeholder="ابحث باسم القناة..." oninput="renderChannels()" />
+        <select id="chCatFilter" onchange="renderChannels()"></select>
+        <button class="ok" style="width:100%;margin-bottom:6px" onclick="saveChannelsToRepo()">💾 حفظ تعديلات القنوات في source.json</button>
+      </div>
+
+      <!-- نموذج إضافة/تعديل قناة -->
+      <div id="chFormBox" class="card hidden">
+        <h3 id="chFormTitle">إضافة قناة</h3>
+        <input type="hidden" id="editIdx" value="-1" />
+        <label>اسم القناة</label>
+        <input id="fName" type="text" placeholder="مثال: beIN Sports 1" />
+        <label>القسم</label>
+        <select id="fCat"></select>
+        <label>نوع التشغيل</label>
+        <select id="fType">
+          <option value="hls">مباشر (hls / m3u8)</option>
+          <option value="web">صفحة ويب (web)</option>
+        </select>
+        <label>رابط الشعار (اختياري)</label>
+        <input id="fLogo" type="url" dir="ltr" placeholder="https://..." />
+        <label>السيرفرات (سطر لكل سيرفر بالصيغة: اسم السيرفر | الرابط)</label>
+        <textarea id="fServers" placeholder="سيرفر 1 | https://example.com/live.m3u8"></textarea>
+        <div class="row">
+          <button class="ok" style="flex:1" onclick="applyChForm()">اعتماد القناة</button>
+          <button class="sec" onclick="closeChForm()">إلغاء</button>
+        </div>
+      </div>
+
+      <div id="channelsList"></div>
+    </div>
+
+    <!-- تبويب الأكواد القصيرة -->
+    <div id="tabCodes" class="hidden">
+      <div class="card">
+        <h3>🔑 إنشاء كود قصير جديد</h3>
+        <p class="muted">يدخل المستخدم هذا الرقم في «شووف» لتحميل قنواته مباشرة (مثال: 202620).</p>
+        <label>رقم الكود (4 إلى 12 رقماً)</label>
+        <input id="codeNum" type="number" placeholder="مثال: 202620" dir="ltr" />
+        <label>محتوى الكود</label>
+        <select id="codeMode" onchange="toggleCodeCustom()">
+          <option value="clone">نسخة من قنوات source.json الحالية</option>
+          <option value="custom">قنوات مخصصة أكتبها بالأسفل</option>
+        </select>
+        <div id="codeCustomBox" class="hidden">
+          <label>القنوات المخصصة (سطر لكل قناة: اسم القناة | رابط البث)</label>
+          <textarea id="codeCustomText" placeholder="قناة 1 | https://example.com/1.m3u8&#10;قناة 2 | https://example.com/2.m3u8"></textarea>
+        </div>
+        <button class="ok" style="width:100%" onclick="createShortCode()">✨ إنشاء وحفظ الكود</button>
+      </div>
+      <div class="card">
+        <h3>الأكواد المحفوظة حالياً</h3>
+        <div id="codesList" class="muted">جاري التحميل...</div>
+      </div>
+    </div>
+  </div>
+
+<script>
+const REPO = "bashar730/streambox-v1";
+const BRANCH = "main";
+let TOKEN = localStorage.getItem("shoof_gh_token") || "";
+let sourceData = null;
+let sourceSha = "";
+
+const $ = id => document.getElementById(id);
+
+function toast(msg, type = "ok") {
+  const t = $("toast");
+  t.textContent = msg;
+  t.style.background = type === "err" ? "#ef4444" : (type === "warn" ? "#f59e0b" : "#10b981");
+  t.style.color = "#fff";
+  t.style.display = "block";
+  clearTimeout(window._t);
+  window._t = setTimeout(() => t.style.display = "none", 3500);
+}
+
+function toB64(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = "";
+  for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+  return btoa(bin);
+}
+
+function fromB64(b64) {
+  const bin = atob(b64.replace(/\s/g, ""));
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder("utf-8").decode(bytes);
+}
+
+async function gh(path, opts = {}) {
+  const url = `https://api.github.com/repos/${REPO}/${path}`;
+  const res = await fetch(url, {
+    ...opts,
+    headers: {
+      "Authorization": `Bearer ${TOKEN}`,
+      "Accept": "application/vnd.github+json",
+      "Content-Type": "application/json",
+      ...(opts.headers || {})
+    }
+  });
+  if (res.status === 204) return null;
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.message || `HTTP ${res.status}`);
+  return data;
+}
+
+function saveTokenAndLogin() {
+  const v = $("tokenInput").value.trim();
+  if (!v) return toast("أدخل التوكن أولاً", "err");
+  TOKEN = v;
+  localStorage.setItem("shoof_gh_token", TOKEN);
+  loadAll();
+}
+
+function logout() {
+  localStorage.removeItem("shoof_gh_token");
+  TOKEN = "";
+  $("appBox").classList.add("hidden");
+  $("loginBox").classList.remove("hidden");
+}
+
+function showTab(name) {
+  ["settings", "channels", "codes"].forEach(k => {
+    $("tab" + k[0].toUpperCase() + k.slice(1)).classList.toggle("hidden", k !== name);
+    $("t" + k[0].toUpperCase() + k.slice(1)).classList.toggle("active", k === name);
+  });
+}
+
+async function fetchFreshSource() {
+  const file = await gh(`contents/source.json?ref=${BRANCH}&_=${Date.now()}`);
+  sourceSha = file.sha;
+  sourceData = JSON.parse(fromB64(file.content));
+  return sourceData;
+}
+
+async function loadAll() {
+  try {
+    toast("جاري تحميل البيانات...", "warn");
+    await fetchFreshSource();
+    $("loginBox").classList.add("hidden");
+    $("appBox").classList.remove("hidden");
+
+    $("stVersion").textContent = sourceData.version ?? "-";
+    $("stChannels").textContent = (sourceData.channels || []).length;
+
+    const n = sourceData.app_notice || {};
+    $("noticeEnabled").checked = !!n.enabled;
+    $("noticeText").value = n.text || "";
+    $("noticeUrl").value = n.url || "";
+
+    const a = sourceData.ads_config || {};
+    $("adsEnabled").checked = !!a.enabled;
+    $("bannerEnabled").checked = a.banner_enabled !== false;
+    $("adsNetwork").value = a.active_network || "test_mode";
+    $("startioId").value = a.startio_app_id || "";
+    $("adsInterval").value = a.interstitial_interval_minutes || 60;
+
+    fillCategories();
+    renderChannels();
+    loadCronStatus();
+    loadCodes();
+    toast("تم تحميل البيانات بنجاح ✅");
+  } catch (e) {
+    toast("خطأ في التحميل: " + e.message, "err");
+  }
+}
+
+async function loadCronStatus() {
+  try {
+    const runs = await gh(`actions/workflows/auto_update.yml/runs?per_page=1&_=${Date.now()}`);
+    const r = (runs.workflow_runs || [])[0];
+    if (!r) { $("stCron").textContent = "لا يوجد"; return; }
+    const icon = r.status !== "completed" ? "⏳" : (r.conclusion === "success" ? "✅" : "❌");
+    const mins = Math.max(0, Math.round((Date.now() - new Date(r.updated_at).getTime()) / 60000));
+    $("stCron").textContent = `${icon} قبل ${mins}د`;
+  } catch { $("stCron").textContent = "غير متاح"; }
+}
+
+async function triggerUpdate() {
+  try {
+    await gh("actions/workflows/auto_update.yml/dispatches", {
+      method: "POST",
+      body: JSON.stringify({ ref: BRANCH })
+    });
+    toast("تم إطلاق تحديث القنوات الآن 🚀");
+    setTimeout(loadCronStatus, 4000);
+  } catch (e) { toast("فشل التشغيل: " + e.message, "err"); }
+}
+
+async function saveSettings() {
+  try {
+    toast("جاري الحفظ...", "warn");
+    await fetchFreshSource();
+    sourceData.version = (Number(sourceData.version) || 1) + 1;
+    sourceData.app_notice = {
+      enabled: $("noticeEnabled").checked,
+      text: $("noticeText").value.trim(),
+      url: $("noticeUrl").value.trim()
+    };
+    sourceData.ads_config = {
+      enabled: $("adsEnabled").checked,
+      banner_enabled: $("bannerEnabled").checked,
+      interstitial_interval_minutes: Number($("adsInterval").value) || 60,
+      active_network: $("adsNetwork").value,
+      startio_app_id: $("startioId").value.trim()
+    };
+    const res = await gh("contents/source.json", {
+      method: "PUT",
+      body: JSON.stringify({
+        message: "admin: update notice & ads_config",
+        content: toB64(JSON.stringify(sourceData, null, 2)),
+        sha: sourceSha,
+        branch: BRANCH
+      })
+    });
+    sourceSha = res.content.sha;
+    $("stVersion").textContent = sourceData.version;
+    toast("تم حفظ الإعدادات ورفعها للتطبيق ✅");
+  } catch (e) { toast("فشل الحفظ: " + e.message, "err"); }
+}
+
+function fillCategories() {
+  const cats = sourceData.categories || [];
+  $("chCatFilter").innerHTML = `<option value="all">كل الأقسام (${(sourceData.channels||[]).length})</option>` +
+    cats.map(c => `<option value="${c.id}">${c.name}</option>`).join("");
+  $("fCat").innerHTML = cats.map(c => `<option value="${c.id}">${c.name}</option>`).join("");
+}
+
+function renderChannels() {
+  const q = $("chSearch").value.trim().toLowerCase();
+  const cat = $("chCatFilter").value || "all";
+  const list = sourceData.channels || [];
+  const box = $("channelsList");
+  let html = "";
+  list.forEach((ch, idx) => {
+    if (cat !== "all" && ch.category_id !== cat) return;
+    if (q && !(ch.name || "").toLowerCase().includes(q)) return;
+    const sc = (ch.servers || []).length;
+    html += `<div class="item between">
+      <div>
+        <b>${ch.name}</b>
+        <span class="badge">${ch.type || "hls"}</span>
+        <span class="badge">${sc} سيرفر</span>
+        <div class="muted">${ch.category_id}</div>
+      </div>
+      <div class="row">
+        <button class="sm sec" onclick="openChForm(${idx})">تعديل</button>
+        <button class="sm err" onclick="deleteCh(${idx})">حذف</button>
+      </div>
+    </div>`;
+  });
+  box.innerHTML = html || `<div class="card muted">لا توجد قنوات مطابقة للبحث.</div>`;
+}
+
+function openChForm(idx) {
+  $("editIdx").value = idx;
+  $("chFormBox").classList.remove("hidden");
+  if (idx === -1) {
+    $("chFormTitle").textContent = "إضافة قناة جديدة";
+    $("fName").value = ""; $("fLogo").value = ""; $("fType").value = "hls"; $("fServers").value = "";
+  } else {
+    const ch = sourceData.channels[idx];
+    $("chFormTitle").textContent = "تعديل: " + ch.name;
+    $("fName").value = ch.name || "";
+    $("fCat").value = ch.category_id || (sourceData.categories[0]?.id || "sports");
+    $("fType").value = ch.type || "hls";
+    $("fLogo").value = ch.logo || "";
+    $("fServers").value = (ch.servers || []).map(s => `${s.name || "سيرفر"} | ${s.url || ""}`).join("\n");
+  }
+  $("chFormBox").scrollIntoView({ behavior: "smooth" });
+}
+
+function closeChForm() { $("chFormBox").classList.add("hidden"); }
+
+function applyChForm() {
+  const name = $("fName").value.trim();
+  if (!name) return toast("اكتب اسم القناة", "err");
+  const lines = $("fServers").value.split("\n").map(l => l.trim()).filter(Boolean);
+  const servers = lines.map((line, i) => {
+    const parts = line.split("|").map(p => p.trim());
+    const url = parts.length > 1 ? parts.slice(1).join("|") : parts[0];
+    const sName = parts.length > 1 ? parts[0] : `سيرفر ${i + 1}`;
+    return { name: sName, url, headers: {} };
+  }).filter(s => s.url);
+
+  const idx = Number($("editIdx").value);
+  const obj = {
+    id: idx === -1 ? "ch_" + Date.now() : (sourceData.channels[idx].id || "ch_" + Date.now()),
+    category_id: $("fCat").value,
+    name,
+    logo: $("fLogo").value.trim(),
+    type: $("fType").value,
+    servers
+  };
+  if (idx === -1) sourceData.channels.unshift(obj);
+  else sourceData.channels[idx] = { ...sourceData.channels[idx], ...obj };
+  closeChForm();
+  renderChannels();
+  $("stChannels").textContent = sourceData.channels.length;
+  toast("تم التعديل محلياً — اضغط «حفظ تعديلات القنوات» لرفعها", "warn");
+}
+
+function deleteCh(idx) {
+  if (!confirm(`حذف قناة "${sourceData.channels[idx].name}"؟`)) return;
+  sourceData.channels.splice(idx, 1);
+  renderChannels();
+  $("stChannels").textContent = sourceData.channels.length;
+  toast("تم الحذف محلياً — اضغط «حفظ تعديلات القنوات» لرفع التغيير", "warn");
+}
+
+async function saveChannelsToRepo() {
+  try {
+    toast("جاري رفع القنوات...", "warn");
+    const fresh = await gh(`contents/source.json?ref=${BRANCH}&_=${Date.now()}`);
+    sourceSha = fresh.sha;
+    sourceData.version = (Number(sourceData.version) || 1) + 1;
+    const res = await gh("contents/source.json", {
+      method: "PUT",
+      body: JSON.stringify({
+        message: "admin: update channels list",
+        content: toB64(JSON.stringify(sourceData, null, 2)),
+        sha: sourceSha,
+        branch: BRANCH
+      })
+    });
+    sourceSha = res.content.sha;
+    $("stVersion").textContent = sourceData.version;
+    toast("تم حفظ القنوات في source.json بنجاح ✅");
+  } catch (e) { toast("فشل الحفظ: " + e.message, "err"); }
+}
+
+function toggleCodeCustom() {
+  $("codeCustomBox").classList.toggle("hidden", $("codeMode").value !== "custom");
+}
+
+async function loadCodes() {
+  const box = $("codesList");
+  try {
+    const items = await gh(`contents/codes?ref=${BRANCH}&_=${Date.now()}`);
+    const files = (Array.isArray(items) ? items : []).filter(f => f.name.endsWith(".json"));
+    if (!files.length) { box.innerHTML = "لا توجد أكواد قصيرة بعد."; return; }
+    box.innerHTML = files.map(f => {
+      const code = f.name.replace(".json", "");
+      return `<div class="item between">
+        <div><b>كود: ${code}</b><div class="muted">codes/${f.name}</div></div>
+        <button class="sm err" onclick="deleteCode('${f.name}','${f.sha}')">حذف</button>
+      </div>`;
+    }).join("");
+  } catch { box.innerHTML = "لا توجد أكواد قصيرة بعد (ستُنشأ تلقائياً مع أول كود)."; }
+}
+
+async function createShortCode() {
+  const num = $("codeNum").value.trim();
+  if (!/^\d{4,12}$/.test(num)) return toast("أدخل كوداً رقمياً من 4 إلى 12 رقماً", "err");
+  let payload;
+  if ($("codeMode").value === "clone") {
+    payload = sourceData;
+  } else {
+    const lines = $("codeCustomText").value.split("\n").map(l => l.trim()).filter(Boolean);
+    if (!lines.length) return toast("أضف قناة واحدة على الأقل", "err");
+    const channels = lines.map((line, i) => {
+      const parts = line.split("|").map(p => p.trim());
+      const name = parts.length > 1 ? parts[0] : `قناة ${i + 1}`;
+      const url = parts.length > 1 ? parts.slice(1).join("|") : parts[0];
+      return { id: `c_${i+1}`, category_id: "vip", name, logo: "", type: "hls", servers: [{ name: "سيرفر 1", url, headers: {} }] };
+    });
+    payload = { version: 1, app_notice: sourceData.app_notice, ads_config: sourceData.ads_config, categories: [{ id: "vip", name: "قنوات الكود" }], channels };
+  }
+  try {
+    let existingSha = undefined;
+    try { existingSha = (await gh(`contents/codes/${num}.json?ref=${BRANCH}`)).sha; } catch {}
+    await gh(`contents/codes/${num}.json`, {
+      method: "PUT",
+      body: JSON.stringify({
+        message: `admin: save short code ${num}`,
+        content: toB64(JSON.stringify(payload, null, 2)),
+        ...(existingSha ? { sha: existingSha } : {}),
+        branch: BRANCH
+      })
+    });
+    $("codeNum").value = "";
+    toast(`تم إنشاء الكود ${num} بنجاح 🔑`);
+    loadCodes();
+  } catch (e) { toast("فشل إنشاء الكود: " + e.message, "err"); }
+}
+
+async function deleteCode(name, sha) {
+  if (!confirm(`حذف الكود ${name.replace(".json","")}؟`)) return;
+  try {
+    await gh(`contents/codes/${name}`, {
+      method: "DELETE",
+      body: JSON.stringify({ message: `admin: delete ${name}`, sha, branch: BRANCH })
+    });
+    toast("تم حذف الكود ✅");
+    loadCodes();
+  } catch (e) { toast("فشل الحذف: " + e.message, "err"); }
+}
+
+if (TOKEN) loadAll();
+</script>
+</body>
+</html>
