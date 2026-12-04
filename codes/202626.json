@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "app_notice": {
+    "enabled": true,
+    "text": "تابعونا على تيليغرام للتحديثات والأكواد  الجديدة وما هوجديد",
+    "url": "https://t.me/your_channel"
+  },
+  "ads_config": {
+    "enabled": true,
+    "banner_enabled": true,
+    "interstitial_interval_minutes": 60,
+    "active_network": "test_mode",
+    "startio_app_id": ""
+  },
+  "categories": [
+    {
+      "id": "vip",
+      "name": "قنوات الكود"
+    }
+  ],
+  "channels": [
+    {
+      "id": "c_1",
+      "category_id": "vip",
+      "name": "قناة 1",
+      "logo": "",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1",
+          "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796445440/ei/oEATa7r3F8qMvdIP0bHK0Q0/ip/9.246.39.177/id/FelGGahCbS8.3/itag/92/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D139/sgovp/gir%3Dyes%3Bitag%3D133/rqh/1/hls_chunk_host/rr6---sn-n25jxm-ocve.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/bui/AZIlyCi__H3M7Y5k_Gr1bb173d-S2lMJVGmCIY_G5bTT7p9JZ-a1GUrmlaZQaT863MkhMVeiabrT6jWT/spc/nfZ8ZgxtFq7muPQrvf2O75PTTi3jF8ToN8cs4wIOP0UJP2T48hDb6ZfThnaecPB9sSnOj241mA/vprv/1/ns/RJSNpYHNXhsrABUU7jjh-t4a/reg/0/playlist_type/DVR/initcwndbps/127125/met/1796423841,/mh/g-/mip/9.246.39.5/mm/44/mn/sn-n25jxm-ocve/ms/lva/mv/m/mvi/6/pl/24/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52183204,52390982/n/CTmf5BBBITvYoIi_i0/mt/1796423336/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,bui,spc,vprv,ns,reg,playlist_type/sig/AE0s2JYwRAIgSR2guhj783oTn2oEByhsFepc1dtO4-eWgNlV-a-h_kcCIDvyH3CRFLJb4Dpchj2cmEDJ7GM0LGTd5jiwhWr9BvYq/lsparams/hls_chunk_host,initcwndbps,met,mh,mip,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgQ9kY-1j8Lpax_yhI9XdxaJ5Sp-qtZtBVlUhh33HfUnMCIQCkF2qQr484JT0GmlNbzs9cSIggB1F2OcWXuhqPbqZXNw%3D%3D/playlist/index.m3u8",
+          "headers": {}
+        }
+      ]
+    }
+  ]
+}
