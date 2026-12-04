@@ -1,5 +1,5 @@
 {
-  "version": 114,
+  "version": 116,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد  الجديدة وما هوجديد",
@@ -365,16 +365,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -588,16 +588,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -665,16 +665,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -690,16 +690,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -823,16 +823,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -848,16 +848,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -873,16 +873,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -898,16 +898,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -923,16 +923,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -948,16 +948,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -973,16 +973,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -998,16 +998,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -1023,16 +1023,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -1048,16 +1048,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -1073,16 +1073,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -1098,16 +1098,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -1123,16 +1123,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -1148,16 +1148,16 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (beIN Sports)",
-          "url": "https://alkorra.com/",
+          "name": "سيرفر 1 (BEIN TEST WEB)",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 2 (BEIN TEST WEB)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "name": "سيرفر 2 (beIN Sports)",
+          "url": "https://alkorra.com/",
           "type": "web",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -1168,13 +1168,13 @@
     {
       "id": "sport_1",
       "category_id": "sports",
-      "name": "beIN Sports",
+      "name": "BEIN TEST WEB",
       "logo": "",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://alkorra.com/",
+          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -1184,13 +1184,13 @@
     {
       "id": "sport_2",
       "category_id": "sports",
-      "name": "BEIN TEST WEB",
+      "name": "beIN Sports",
       "logo": "",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://25.pinkshooters.com/bein-sports-hd-2/",
+          "url": "https://alkorra.com/",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -1232,22 +1232,6 @@
     {
       "id": "sport_5",
       "category_id": "sports",
-      "name": "Oman Sports TV (1080p) [Not 24/7]",
-      "logo": "https://i.imgur.com/1omi7p8.png",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "sport_6",
-      "category_id": "sports",
       "name": "beIN SPORTS XTRA (1080p)",
       "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
       "type": "hls",
@@ -1262,15 +1246,31 @@
       ]
     },
     {
-      "id": "sport_7",
+      "id": "sport_6",
       "category_id": "sports",
-      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/fBpLsbC.png",
+      "name": "Oman Sports TV (1080p) [Not 24/7]",
+      "logo": "https://i.imgur.com/1omi7p8.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sport_7",
+      "category_id": "sports",
+      "name": "Al Iraqia Sport (720p)",
+      "logo": "https://i.imgur.com/DrrlxTO.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر مباشر (مفتوح)",
+          "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -1296,13 +1296,13 @@
     {
       "id": "sport_9",
       "category_id": "sports",
-      "name": "Al Iraqia Sport (720p)",
-      "logo": "https://i.imgur.com/DrrlxTO.png",
+      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/fBpLsbC.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
