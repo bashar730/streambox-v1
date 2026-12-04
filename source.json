@@ -1,5 +1,5 @@
 {
-  "version": 97,
+  "version": 98,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد  الجديدة وما هوجديد",
@@ -27,6 +27,20 @@
     }
   ],
   "channels": [
+    {
+      "id": "ch_1796423423368",
+      "category_id": "sports",
+      "name": "بين اسبورت",
+      "logo": "https://web.dramalive.cc/",
+      "type": "web",
+      "servers": [
+        {
+          "name": "سيرفر 1",
+          "url": "1",
+          "headers": {}
+        }
+      ]
+    },
     {
       "id": "auto_bein_1",
       "category_id": "sports",
