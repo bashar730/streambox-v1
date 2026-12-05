@@ -1,5 +1,5 @@
 {
-  "version": 383,
+  "version": 385,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد  الجديدة وما هوجديد",
@@ -279,7 +279,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت - متعدد الجودات | SD)",
-          "url": "https://fastly.live.brightcove.com/6386122937112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjYzODYxMjI5MzcxMTIifQ.HPPHHVyUxLnEyCqaO6AP7j1iCOBrMGE-zTe-7mV1-24/playlist-hls.m3u8",
+          "url": "https://fastly.live.brightcove.com/6403055025112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjY0MDMwNTUwMjUxMTIifQ.Csg7lrJRiTyrEmve4yHdrm4fs715JRMK6TTz7YvCg1c/playlist-hls.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -288,7 +288,7 @@
         },
         {
           "name": "سيرفر 2 (يلا شوت - متعدد الجودات | SD)",
-          "url": "https://fastly.live.brightcove.com/6403055025112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjY0MDMwNTUwMjUxMTIifQ.Csg7lrJRiTyrEmve4yHdrm4fs715JRMK6TTz7YvCg1c/playlist-hls.m3u8",
+          "url": "https://fastly.live.brightcove.com/6386122937112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjYzODYxMjI5MzcxMTIifQ.HPPHHVyUxLnEyCqaO6AP7j1iCOBrMGE-zTe-7mV1-24/playlist-hls.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -399,16 +399,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -440,16 +440,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -481,16 +481,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -522,16 +522,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -563,16 +563,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -604,16 +604,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -645,16 +645,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -686,16 +686,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -727,16 +727,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -768,16 +768,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -809,16 +809,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -850,16 +850,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -891,16 +891,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -932,16 +932,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -973,16 +973,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -1041,13 +1041,13 @@
     {
       "id": "sport_4",
       "category_id": "sports",
-      "name": "beIN SPORTS XTRA (1080p)",
-      "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
+      "name": "beIN SPORTS XTRA en Espanol (1080p)",
+      "logo": "https://i.imgur.com/V562tpO.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -1057,13 +1057,13 @@
     {
       "id": "sport_5",
       "category_id": "sports",
-      "name": "beIN SPORTS XTRA en Espanol (1080p)",
-      "logo": "https://i.imgur.com/V562tpO.png",
+      "name": "beIN SPORTS XTRA (1080p)",
+      "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
