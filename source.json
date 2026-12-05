@@ -1,5 +1,5 @@
 {
-  "version": 291,
+  "version": 293,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد  الجديدة وما هوجديد",
@@ -217,22 +217,6 @@
         {
           "name": "سيرفر 1 (رسمي 24/7 - متعدد الجودات)",
           "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
-          "headers": {
-            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "auto_free_omansports",
-      "category_id": "sports",
-      "name": "عُمان الرياضية",
-      "logo": "https://i.imgur.com/1omi7p8.png",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر 1 (رسمي 24/7 - متعدد الجودات)",
-          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
@@ -1300,13 +1284,13 @@
     {
       "id": "sport_6",
       "category_id": "sports",
-      "name": "Bahrain Sports 2 (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/ZkuZmIo.png",
+      "name": "Al Iraqia Sport (720p)",
+      "logo": "https://i.imgur.com/DrrlxTO.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
+          "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -1332,13 +1316,13 @@
     {
       "id": "sport_8",
       "category_id": "sports",
-      "name": "Al Iraqia Sport (720p)",
-      "logo": "https://i.imgur.com/DrrlxTO.png",
+      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/fBpLsbC.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -1348,13 +1332,13 @@
     {
       "id": "sport_9",
       "category_id": "sports",
-      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/fBpLsbC.png",
+      "name": "Bahrain Sports 2 (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/ZkuZmIo.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
