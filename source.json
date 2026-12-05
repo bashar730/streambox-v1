@@ -1,5 +1,5 @@
 {
-  "version": 347,
+  "version": 349,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد  الجديدة وما هوجديد",
@@ -560,7 +560,16 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwiubbb.yallashootstream.biz/hls/ch1/live/index.m3u8",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        },
+        {
+          "name": "سيرفر 2 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -659,7 +668,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch4/live/index.m3u8",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein9.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -667,8 +676,8 @@
           }
         },
         {
-          "name": "سيرفر 2 (يلا شوت (جاهز للمباراة))",
-          "url": "https://y2.kkkooora1.com/cdn/live2/master.m3u8",
+          "name": "سيرفر 2 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch4/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -813,7 +822,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch4/live/index.m3u8",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein9.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -821,8 +830,8 @@
           }
         },
         {
-          "name": "سيرفر 2 (يلا شوت (جاهز للمباراة))",
-          "url": "https://y2.kkkooora1.com/cdn/live2/master.m3u8",
+          "name": "سيرفر 2 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch4/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -912,7 +921,16 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwiubbb.yallashootstream.biz/hls/ch1/live/index.m3u8",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        },
+        {
+          "name": "سيرفر 2 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -930,7 +948,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch4/live/index.m3u8",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein9.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -938,8 +956,8 @@
           }
         },
         {
-          "name": "سيرفر 2 (يلا شوت (جاهز للمباراة))",
-          "url": "https://y2.kkkooora1.com/cdn/live2/master.m3u8",
+          "name": "سيرفر 2 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch4/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -1381,13 +1399,13 @@
     {
       "id": "sport_6",
       "category_id": "sports",
-      "name": "Oman Sports TV (1080p) [Not 24/7]",
-      "logo": "https://i.imgur.com/1omi7p8.png",
+      "name": "Al Iraqia Sport (720p)",
+      "logo": "https://i.imgur.com/DrrlxTO.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
+          "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -1397,13 +1415,13 @@
     {
       "id": "sport_7",
       "category_id": "sports",
-      "name": "Al Iraqia Sport (720p)",
-      "logo": "https://i.imgur.com/DrrlxTO.png",
+      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/fBpLsbC.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -1428,22 +1446,6 @@
     },
     {
       "id": "sport_9",
-      "category_id": "sports",
-      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/fBpLsbC.png",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "sport_10",
       "category_id": "sports",
       "name": "beIN Sports USA (576p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png",
