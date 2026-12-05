@@ -1,5 +1,5 @@
 {
-  "version": 367,
+  "version": 369,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد  الجديدة وما هوجديد",
@@ -72,7 +72,7 @@
         },
         {
           "name": "سيرفر 2 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
+          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch2/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -81,7 +81,7 @@
         },
         {
           "name": "سيرفر 3 (يلا شوت)",
-          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch2/live/index.m3u8",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -117,7 +117,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch4/live/index.m3u8",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein9.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -134,8 +134,8 @@
           }
         },
         {
-          "name": "سيرفر 3 (يلا شوت (جاهز للمباراة))",
-          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein9.m3u8",
+          "name": "سيرفر 3 (يلا شوت)",
+          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch4/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -153,7 +153,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch5/live/index.m3u8",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -162,7 +162,7 @@
         },
         {
           "name": "سيرفر 2 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
+          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch5/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -170,8 +170,8 @@
           }
         },
         {
-          "name": "سيرفر 3 (يلا شوت (جاهز للمباراة))",
-          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8",
+          "name": "سيرفر 3 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -243,7 +243,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch8/live/index.m3u8",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -251,8 +251,8 @@
           }
         },
         {
-          "name": "سيرفر 2 (يلا شوت (جاهز للمباراة))",
-          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8",
+          "name": "سيرفر 2 (يلا شوت)",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch8/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -400,7 +400,7 @@
         },
         {
           "name": "سيرفر 2 (يلا شوت)",
-          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch2/live/index.m3u8",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -409,7 +409,7 @@
         },
         {
           "name": "سيرفر 3 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
+          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch2/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -436,7 +436,7 @@
         },
         {
           "name": "سيرفر 2 (يلا شوت)",
-          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch2/live/index.m3u8",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -445,7 +445,7 @@
         },
         {
           "name": "سيرفر 3 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
+          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch2/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -472,7 +472,7 @@
         },
         {
           "name": "سيرفر 2 (يلا شوت)",
-          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch2/live/index.m3u8",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -481,7 +481,7 @@
         },
         {
           "name": "سيرفر 3 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch2/live/index.m3u8",
+          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch2/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -668,15 +668,6 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (يلا شوت)",
           "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch5/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
@@ -685,8 +676,17 @@
           }
         },
         {
-          "name": "سيرفر 3 (يلا شوت)",
+          "name": "سيرفر 2 (يلا شوت)",
           "url": "https://cqwibbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        },
+        {
+          "name": "سيرفر 3 (يلا شوت (جاهز للمباراة))",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -785,7 +785,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein9.m3u8",
+          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch4/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -802,8 +802,8 @@
           }
         },
         {
-          "name": "سيرفر 3 (يلا شوت)",
-          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch4/live/index.m3u8",
+          "name": "سيرفر 3 (يلا شوت (جاهز للمباراة))",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein9.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -948,7 +948,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein9.m3u8",
+          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch4/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -965,8 +965,8 @@
           }
         },
         {
-          "name": "سيرفر 3 (يلا شوت)",
-          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch4/live/index.m3u8",
+          "name": "سيرفر 3 (يلا شوت (جاهز للمباراة))",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein9.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -984,7 +984,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch8/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -992,8 +992,8 @@
           }
         },
         {
-          "name": "سيرفر 2 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch8/live/index.m3u8",
+          "name": "سيرفر 2 (يلا شوت (جاهز للمباراة))",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -1011,7 +1011,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8",
+          "url": "https://cqwibbb.yallashootstream.biz/hls/ch8/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -1019,8 +1019,8 @@
           }
         },
         {
-          "name": "سيرفر 2 (يلا شوت)",
-          "url": "https://cqwibbb.yallashootstream.biz/hls/ch8/live/index.m3u8",
+          "name": "سيرفر 2 (يلا شوت (جاهز للمباراة))",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -1056,15 +1056,6 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
-            "Referer": "https://new.yallashootstream.com/",
-            "Origin": "https://new.yallashootstream.com"
-          }
-        },
-        {
-          "name": "سيرفر 2 (يلا شوت)",
           "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch5/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
@@ -1073,8 +1064,17 @@
           }
         },
         {
-          "name": "سيرفر 3 (يلا شوت)",
+          "name": "سيرفر 2 (يلا شوت)",
           "url": "https://cqwibbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://new.yallashootstream.com/",
+            "Origin": "https://new.yallashootstream.com"
+          }
+        },
+        {
+          "name": "سيرفر 3 (يلا شوت (جاهز للمباراة))",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -1092,7 +1092,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein9.m3u8",
+          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch4/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -1109,8 +1109,8 @@
           }
         },
         {
-          "name": "سيرفر 3 (يلا شوت)",
-          "url": "https://vrwibbbbbb.yallashoooootlive.online/hls/ch4/live/index.m3u8",
+          "name": "سيرفر 3 (يلا شوت (جاهز للمباراة))",
+          "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein9.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
