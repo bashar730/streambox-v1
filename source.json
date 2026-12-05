@@ -1,5 +1,5 @@
 {
-  "version": 307,
+  "version": 309,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد  الجديدة وما هوجديد",
@@ -117,7 +117,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت)",
-          "url": "https://cqwiubbb.yallashootstream.biz/hls/ch5/live/index.m3u8",
+          "url": "https://cqwiubbb.yallashootstream.biz/hls/ch1/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -217,6 +217,22 @@
         {
           "name": "سيرفر 1 (رسمي 24/7 - متعدد الجودات)",
           "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
+          "headers": {
+            "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auto_free_omansports",
+      "category_id": "sports",
+      "name": "عُمان الرياضية",
+      "logo": "https://i.imgur.com/1omi7p8.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر 1 (رسمي 24/7 - متعدد الجودات)",
+          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
           "headers": {
             "User-Agent": "VLC/3.0.18 LibVLC/3.0.18"
           }
@@ -471,8 +487,8 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
-          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch3/live/index.m3u8",
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch10/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -647,8 +663,8 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
-          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch3/live/index.m3u8",
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch10/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -665,8 +681,8 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
-          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch3/live/index.m3u8",
+          "name": "سيرفر 1 (يلا شوت)",
+          "url": "https://zqwibbbbb.yallashootcup.com/hls/ch10/live/index.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -1252,22 +1268,6 @@
     {
       "id": "sport_4",
       "category_id": "sports",
-      "name": "Oman Sports TV (1080p) [Not 24/7]",
-      "logo": "https://i.imgur.com/1omi7p8.png",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "sport_5",
-      "category_id": "sports",
       "name": "beIN SPORTS XTRA en Espanol (1080p)",
       "logo": "https://i.imgur.com/V562tpO.png",
       "type": "hls",
@@ -1282,7 +1282,7 @@
       ]
     },
     {
-      "id": "sport_6",
+      "id": "sport_5",
       "category_id": "sports",
       "name": "beIN SPORTS XTRA (1080p)",
       "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
@@ -1291,6 +1291,22 @@
         {
           "name": "سيرفر مباشر (مفتوح)",
           "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sport_6",
+      "category_id": "sports",
+      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/fBpLsbC.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر مباشر (مفتوح)",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -1316,22 +1332,6 @@
     {
       "id": "sport_8",
       "category_id": "sports",
-      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/fBpLsbC.png",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "sport_9",
-      "category_id": "sports",
       "name": "Bahrain Sports 2 (720p) [Not 24/7]",
       "logo": "https://i.imgur.com/ZkuZmIo.png",
       "type": "hls",
@@ -1346,7 +1346,7 @@
       ]
     },
     {
-      "id": "sport_10",
+      "id": "sport_9",
       "category_id": "sports",
       "name": "beIN Sports USA (576p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png",
