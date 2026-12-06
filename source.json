@@ -1,5 +1,5 @@
 {
-  "version": 530,
+  "version": 532,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد  الجديدة وما هوجديد",
@@ -71,7 +71,7 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
+          "name": "سيرفر 1 (يلا شوت)",
           "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
@@ -1526,13 +1526,13 @@
     {
       "id": "sport_5",
       "category_id": "sports",
-      "name": "Oman Sports TV (1080p) [Not 24/7]",
-      "logo": "https://i.imgur.com/1omi7p8.png",
+      "name": "beIN SPORTS XTRA (1080p)",
+      "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -1542,13 +1542,13 @@
     {
       "id": "sport_6",
       "category_id": "sports",
-      "name": "beIN SPORTS XTRA (1080p)",
-      "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
+      "name": "Oman Sports TV (1080p) [Not 24/7]",
+      "logo": "https://i.imgur.com/1omi7p8.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -1574,13 +1574,13 @@
     {
       "id": "sport_8",
       "category_id": "sports",
-      "name": "Bahrain Sports 2 (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/ZkuZmIo.png",
+      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/fBpLsbC.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
@@ -1590,13 +1590,13 @@
     {
       "id": "sport_9",
       "category_id": "sports",
-      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/fBpLsbC.png",
+      "name": "Bahrain Sports 2 (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/ZkuZmIo.png",
       "type": "hls",
       "servers": [
         {
           "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
