@@ -1,5 +1,5 @@
 {
-  "version": 634,
+  "version": 636,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد  الجديدة وما هوجديد",
@@ -361,16 +361,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -402,16 +402,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -464,7 +464,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت - متعدد الجودات | SD)",
-          "url": "https://dswibbbbbbb.yallashootcup.com/hls/ch2/master.m3u8",
+          "url": "https://dswibbbbbbb.yallashoooootlive.online/hls/ch2/master.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -473,7 +473,7 @@
         },
         {
           "name": "سيرفر 2 (يلا شوت - متعدد الجودات | SD)",
-          "url": "https://dswibbbbbbb.yallashoooootlive.online/hls/ch2/master.m3u8",
+          "url": "https://dswibbbbbbb.yallashootcup.com/hls/ch2/master.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -491,7 +491,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت - متعدد الجودات | SD)",
-          "url": "https://dswibbbbbbb.yallashootcup.com/hls/ch2/master.m3u8",
+          "url": "https://dswibbbbbbb.yallashoooootlive.online/hls/ch2/master.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -500,7 +500,7 @@
         },
         {
           "name": "سيرفر 2 (يلا شوت - متعدد الجودات | SD)",
-          "url": "https://dswibbbbbbb.yallashoooootlive.online/hls/ch2/master.m3u8",
+          "url": "https://dswibbbbbbb.yallashootcup.com/hls/ch2/master.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -518,7 +518,7 @@
       "servers": [
         {
           "name": "سيرفر 1 (يلا شوت - متعدد الجودات | SD)",
-          "url": "https://dswibbbbbbb.yallashootcup.com/hls/ch2/master.m3u8",
+          "url": "https://dswibbbbbbb.yallashoooootlive.online/hls/ch2/master.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -527,7 +527,7 @@
         },
         {
           "name": "سيرفر 2 (يلا شوت - متعدد الجودات | SD)",
-          "url": "https://dswibbbbbbb.yallashoooootlive.online/hls/ch2/master.m3u8",
+          "url": "https://dswibbbbbbb.yallashootcup.com/hls/ch2/master.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
             "Referer": "https://new.yallashootstream.com/",
@@ -826,16 +826,16 @@
           }
         },
         {
-          "name": "سيرفر 3 (beIN SPORTS XTRA en Es)",
-          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+          "name": "سيرفر 3 (beIN SPORTS XTRA (1080)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
         },
         {
-          "name": "سيرفر 4 (beIN SPORTS XTRA (1080)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "name": "سيرفر 4 (beIN SPORTS XTRA en Es)",
+          "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "type": "hls",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
@@ -1330,6 +1330,22 @@
     {
       "id": "sport_4",
       "category_id": "sports",
+      "name": "beIN SPORTS XTRA (1080p)",
+      "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
+      "type": "hls",
+      "servers": [
+        {
+          "name": "سيرفر مباشر (مفتوح)",
+          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sport_5",
+      "category_id": "sports",
       "name": "beIN SPORTS XTRA en Espanol (1080p)",
       "logo": "https://i.imgur.com/V562tpO.png",
       "type": "hls",
@@ -1344,7 +1360,7 @@
       ]
     },
     {
-      "id": "sport_5",
+      "id": "sport_6",
       "category_id": "sports",
       "name": "Oman Sports TV (1080p) [Not 24/7]",
       "logo": "https://i.imgur.com/1omi7p8.png",
@@ -1353,22 +1369,6 @@
         {
           "name": "سيرفر مباشر (مفتوح)",
           "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
-          }
-        }
-      ]
-    },
-    {
-      "id": "sport_6",
-      "category_id": "sports",
-      "name": "beIN SPORTS XTRA (1080p)",
-      "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
-      "type": "hls",
-      "servers": [
-        {
-          "name": "سيرفر مباشر (مفتوح)",
-          "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36"
           }
