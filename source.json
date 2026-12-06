@@ -1,5 +1,5 @@
 {
-  "version": 469,
+  "version": 470,
   "app_notice": {
     "enabled": true,
     "text": "تابعونا على تيليغرام للتحديثات والأكواد  الجديدة وما هوجديد",
@@ -215,7 +215,7 @@
       "type": "hls",
       "servers": [
         {
-          "name": "سيرفر 1 (يلا شوت)",
+          "name": "سيرفر 1 (يلا شوت (جاهز للمباراة))",
           "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein3.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
